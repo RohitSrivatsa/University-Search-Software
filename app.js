@@ -469,23 +469,6 @@ function viewCompare() {
   $('#cmpClear').addEventListener('click', () => { cmp = []; saveCmp(); viewCompare(); });
 }
 
-// ---------- about ----------
-function viewAbout() {
-  const srcs = D.schools.reduce((a, s) => a + (s.sources || []).length, 0);
-  app.innerHTML = `<section class="band"><div class="wrap prose">
-    <h1>About the data</h1>
-    <p>NS Program Finder brings together the programs of Nova Scotia's ${D.schools.length} universities in one searchable place. Every entry was compiled from the universities' own websites, academic calendars and viewbooks (${srcs.toLocaleString('en-CA')} source pages), and links back to the official page it came from. Last compiled ${esc(D.generated || '')}.</p>
-    <h2>What each entry tells you</h2>
-    <ul><li><b>Credentials</b>: the degrees, diplomas or certificates the program leads to (for example BSc, BSc Honours, MSc, PhD).</li>
-    <li><b>Experiential learning</b>: co-op, internships, exchange, study abroad, service learning, research, practicums and field schools. A tag on a program means an official page connects that opportunity to the program. University-wide opportunities are listed on each university's page.</li>
-    <li><b>Admissions and tuition</b>: program-specific requirements where the university publishes them, otherwise the university-wide minimum. Tuition is the typical full-time annual tuition (before fees) for that university, not a quote for a specific program.</li></ul>
-    <h2>Limits</h2>
-    <p>Programs, requirements and fees change every year, and some programs (especially professional and graduate ones) set their own tuition. Treat this as a starting point and confirm on the official page before applying. Nova Scotia Community College is not included yet.</p>
-    <h2>Universities covered</h2>
-    <ul>${D.schools.map(s => `<li><a href="#school-${esc(s.id)}">${esc(s.name)}</a>: ${plural(D.programs.filter(p => p.school === s.id).length, 'program')}${s.lastVerified ? `, checked ${esc(s.lastVerified)}` : ''}</li>`).join('')}</ul>
-  </div></section>`;
-}
-
 // ---------- router & global events ----------
 function route() {
   closeSheet();
@@ -496,7 +479,6 @@ function route() {
   if (h.startsWith('school-')) viewSchool(h.slice(7));
   else if (h === 'schools') viewSchools();
   else if (h === 'compare') viewCompare();
-  else if (h === 'about') viewAbout();
   else viewSearch();
   if (route.ran) { window.scrollTo(0, 0); app.focus({ preventScroll: true }); }
   route.ran = true;
