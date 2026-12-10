@@ -1,0 +1,1979 @@
+{
+  "id": "smu",
+  "name": "Saint Mary's University",
+  "shortName": "SMU",
+  "city": "Halifax",
+  "lat": 44.6316,
+  "lng": -63.5793,
+  "campuses": [
+    "Halifax"
+  ],
+  "founded": 1802,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www.smu.ca",
+  "programsUrl": "https://www.smu.ca/future-students/programs/",
+  "summary": "Saint Mary's University is a mid-sized university in south-end Halifax with Faculties of Arts and Science and the Sobey School of Business. It offers dozens of undergraduate degree, diploma and certificate programs plus master's and doctoral programs, and is known for business, astronomy and a large international student body.",
+  "highlights": [
+    "Sobey School of Business Bachelor of Commerce ranked fifth in Canada (2026)",
+    "Bachelor of Environmental Studies launched in 2011 as the Maritimes' first dedicated environmental studies degree",
+    "Exchange partnerships with 100+ universities in 26 countries",
+    "Co-op available in Commerce, Science and Environmental Studies; co-op for credit in BComm from 2026-27",
+    "Two-year Diploma in Engineering with guaranteed entry to Year 3 of Dalhousie Engineering",
+    "MSc and PhD in Astronomy"
+  ],
+  "tuition": {
+    "year": "2025-26",
+    "domesticUndergrad": 7907,
+    "internationalUndergrad": 30010,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "Charged per 3-credit course; figures are 10 courses (full year) of Arts for Nova Scotia residents ($790.70/course) and international students ($3,001/course). Commerce $916.70 and Science/Engineering $891.70 per course for NS residents; other Canadians pay more ($919 Arts). Co-op fee $500 per course; student fees extra. A later page lists $3,301/course international for 2026-27 and may conflict on 2025-26.",
+    "url": "https://www.smu.ca/academics/undergraduate-tuition-and-fees.html"
+  },
+  "admissions": {
+    "undergradMinimum": "Minimum 70% overall average with no individual grade below 60%; Arts needs English plus academic subjects, Science/Engineering need mathematics and science, Commerce needs mathematics",
+    "gradMinimum": null,
+    "englishRequirement": null,
+    "applicationDeadline": null,
+    "url": "https://smu-ca-public.courseleaf.com/undergraduate/recruitment-admission-services/"
+  },
+  "experiential": [
+    {
+      "type": "coop",
+      "name": "Co-operative Education",
+      "description": "Optional co-op with three four-month paid work terms; students apply after first or second year. BSc applicants can apply directly to the co-op stream; BComm requires 45-69 credit hours, a declared major and a 2.5-2.7 CGPA, and from 2026-27 work terms can earn up to 9 credit hours.",
+      "url": "https://www.smu.ca/cel/students/co-operativeeducationstudents/"
+    },
+    {
+      "type": "exchange",
+      "name": "International Exchange",
+      "description": "One- or two-semester exchanges with more than 100 partner universities in 26 countries, plus a virtual exchange with Justus Liebig University (Germany).",
+      "url": "https://studio.smu.ca/exchange-programs"
+    },
+    {
+      "type": "service-learning",
+      "name": "Community Service Learning",
+      "description": "Course-integrated placements with local community organizations, run by Career & Experiential Learning; about 350 students a year, 425 students across 32 courses in 2025.",
+      "url": "https://www.smu.ca/cel/students/communityservicelearning/"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Ancient Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "classics",
+        "Greece",
+        "Rome",
+        "antiquity"
+      ],
+      "duration": "4 years",
+      "description": "Ancient Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Anthropology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "culture",
+        "archaeology",
+        "human societies"
+      ],
+      "duration": "4 years",
+      "description": "Anthropology is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Asian Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "China",
+        "Japan",
+        "East Asia"
+      ],
+      "duration": "4 years",
+      "description": "Asian Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Atlantic Canada Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Maritimes",
+        "regional studies",
+        "Nova Scotia"
+      ],
+      "duration": "4 years",
+      "description": "Atlantic Canada Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Criminology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "crime",
+        "justice",
+        "policing"
+      ],
+      "duration": "4 years",
+      "description": "Criminology is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "English",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "literature",
+        "writing",
+        "creative writing"
+      ],
+      "duration": "4 years",
+      "description": "English is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "French",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "language",
+        "francophone"
+      ],
+      "duration": "4 years",
+      "description": "French is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Global Development Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "international development",
+        "IDS",
+        "global south"
+      ],
+      "duration": "4 years",
+      "description": "Global Development Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Health, Wellness and Sport in Society",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Health Sciences",
+      "keywords": [
+        "sport",
+        "wellness",
+        "kinesiology",
+        "health"
+      ],
+      "duration": "4 years",
+      "description": "Health, Wellness and Sport in Society is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "History",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "applied history",
+        "past",
+        "heritage"
+      ],
+      "duration": "4 years",
+      "description": "History is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Intercultural Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "culture",
+        "diversity",
+        "intercultural"
+      ],
+      "duration": "4 years",
+      "description": "Intercultural Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Irish Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Ireland",
+        "Celtic",
+        "Gaelic"
+      ],
+      "duration": "4 years",
+      "description": "Irish Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Law and Ethics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "pre-law",
+        "ethics",
+        "justice"
+      ],
+      "duration": "4 years",
+      "description": "Law and Ethics is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Linguistics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "language",
+        "syntax",
+        "phonetics"
+      ],
+      "duration": "4 years",
+      "description": "Linguistics is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Philosophy",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "ethics",
+        "logic",
+        "critical thinking"
+      ],
+      "duration": "4 years",
+      "description": "Philosophy is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Political Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "politics",
+        "government",
+        "international relations"
+      ],
+      "duration": "4 years",
+      "description": "Political Science is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Public Humanities and Heritage",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "museums",
+        "heritage",
+        "public history"
+      ],
+      "duration": "4 years",
+      "description": "Public Humanities and Heritage is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Religion",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "religious studies",
+        "world religions",
+        "study of religion"
+      ],
+      "duration": "4 years",
+      "description": "Religion is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Social Justice and Community Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "social justice",
+        "community",
+        "activism"
+      ],
+      "duration": "4 years",
+      "description": "Social Justice and Community Studies is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Sociology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "society",
+        "social research",
+        "inequality"
+      ],
+      "duration": "4 years",
+      "description": "Sociology is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Spanish and Hispanic Culture",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Spanish",
+        "Hispanic",
+        "Latin America"
+      ],
+      "duration": "4 years",
+      "description": "Spanish and Hispanic Culture is offered as a Major in the Bachelor of Arts (120 credit hours) at Saint Mary's.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/"
+    },
+    {
+      "name": "Economics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BComm"
+      ],
+      "faculty": "Faculty of Arts / Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "economy",
+        "markets",
+        "policy"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a BA Major in the Faculty of Arts and as a Bachelor of Commerce major in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Entrepreneurship",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BComm"
+      ],
+      "faculty": "Faculty of Arts / Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "startup",
+        "small business",
+        "innovation"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a BA Major and as a Bachelor of Commerce major.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Geography",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "GIS",
+        "environment",
+        "maps",
+        "human geography"
+      ],
+      "duration": "4 years",
+      "description": "Available as a Major in both the BA and the BSc (Department of Geography and Environmental Studies); also a BSc concentration.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Mathematics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "statistics",
+        "calculus"
+      ],
+      "duration": "4 years",
+      "description": "Available as a Major in both the BA and the BSc; also a BSc concentration.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Minor",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "behaviour",
+        "mental health",
+        "neuroscience"
+      ],
+      "duration": "4 years",
+      "description": "Psychology can be taken as a major within a BA or a BSc degree.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Minor",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.smu.ca/psychology/psychology-undergraduate-programs.html"
+    },
+    {
+      "name": "Astrophysics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "astronomy",
+        "space",
+        "physics",
+        "telescope"
+      ],
+      "duration": "4 years",
+      "description": "Astrophysics is offered as a Major in the Bachelor of Science.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "life sciences",
+        "ecology",
+        "genetics"
+      ],
+      "duration": "4 years",
+      "description": "Biology is offered as a Major in the Bachelor of Science and as a General BSc concentration.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Chemistry",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "chemical",
+        "lab",
+        "biochemistry"
+      ],
+      "duration": "4 years",
+      "description": "Chemistry is offered as a Major in the Bachelor of Science and as a General BSc concentration.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Computing Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "computer science",
+        "software",
+        "programming",
+        "data"
+      ],
+      "duration": "4 years",
+      "description": "Computing Science is offered as a Major in the Bachelor of Science and as a General BSc concentration.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Earth Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "rocks",
+        "minerals"
+      ],
+      "duration": "4 years",
+      "description": "Earth Science (formerly Geology) is offered as a BSc Major and General BSc concentration.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Environmental Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "environment",
+        "ecology",
+        "sustainability"
+      ],
+      "duration": "4 years",
+      "description": "Environmental Science is offered as a Major in the Bachelor of Science.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Physics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "physics",
+        "astronomy",
+        "quantum"
+      ],
+      "duration": "4 years",
+      "description": "Physics is offered as a Major in the Bachelor of Science and as a General BSc concentration.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Computing Science and Business Administration",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "computing",
+        "business",
+        "information systems"
+      ],
+      "duration": "4 years",
+      "description": "BSc Major combining computing science with business administration courses.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/"
+    },
+    {
+      "name": "Environmental Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BES",
+        "BES Honours"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environment",
+        "sustainability",
+        "climate",
+        "policy"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary 120-credit-hour Bachelor of Environmental Studies launched in 2011, the first dedicated environmental studies degree in the Maritimes; co-op option and an Honours (thesis) route.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/bes-program/"
+    },
+    {
+      "name": "Accounting",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "CPA",
+        "audit",
+        "tax"
+      ],
+      "duration": "4 years",
+      "description": "Accounting is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Finance",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "investments",
+        "banking",
+        "CFA"
+      ],
+      "duration": "4 years",
+      "description": "Finance is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "General Business Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "business",
+        "commerce",
+        "general"
+      ],
+      "duration": "4 years",
+      "description": "General Business Studies is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Global Business Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "international business",
+        "global",
+        "trade"
+      ],
+      "duration": "4 years",
+      "description": "Global Business Management is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Human Resource Management and Industrial Relations",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "HR",
+        "labour relations",
+        "people management"
+      ],
+      "duration": "4 years",
+      "description": "Human Resource Management and Industrial Relations is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "leadership",
+        "organizations",
+        "strategy"
+      ],
+      "duration": "4 years",
+      "description": "Management is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Management Information Systems and Analytics",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "MIS",
+        "business analytics",
+        "information systems",
+        "data"
+      ],
+      "duration": "4 years",
+      "description": "Management Information Systems and Analytics is one of the Bachelor of Commerce majors in the Sobey School of Business. It replaced the former Computer Information Systems major.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Marketing",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "advertising",
+        "branding",
+        "digital marketing"
+      ],
+      "duration": "4 years",
+      "description": "Marketing is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Sports Business",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "sport management",
+        "sports",
+        "events"
+      ],
+      "duration": "4 years",
+      "description": "Sports Business is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Sustainability Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "sustainability",
+        "ESG",
+        "green business"
+      ],
+      "duration": "4 years",
+      "description": "Sustainability Management is one of the Bachelor of Commerce majors in the Sobey School of Business.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/"
+    },
+    {
+      "name": "Film Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "film",
+        "cinema",
+        "media"
+      ],
+      "description": "Inter-university minor offered with Dalhousie and NSCAD, open to undergraduates in all three Saint Mary's faculties.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/programs/film-studies/"
+    },
+    {
+      "name": "German Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "German",
+        "Germany",
+        "language"
+      ],
+      "description": "German Studies is offered as a minor.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/minors/"
+    },
+    {
+      "name": "Women, Gender and Sexuality Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "gender",
+        "feminism",
+        "sexuality"
+      ],
+      "description": "Women, Gender and Sexuality Studies is offered as a minor.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/minors/"
+    },
+    {
+      "name": "Climate Change Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "climate",
+        "environment"
+      ],
+      "description": "Climate Change Studies is offered as a minor.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.smu.ca/bachelor-of-environmental-studies/minor-programs.html"
+    },
+    {
+      "name": "Global Environmental Politics",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environmental policy",
+        "politics",
+        "climate"
+      ],
+      "description": "Global Environmental Politics is offered as a minor.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.smu.ca/bachelor-of-environmental-studies/minor-programs.html"
+    },
+    {
+      "name": "Chinese Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Chinese",
+        "Mandarin",
+        "China"
+      ],
+      "description": "Chinese Studies is listed as an Arts minor (also offered as a certificate).",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/minors/"
+    },
+    {
+      "name": "Japanese Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Japanese",
+        "Japan",
+        "language"
+      ],
+      "description": "Japanese Studies is listed as an Arts minor (also offered as a certificate).",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/minors/"
+    },
+    {
+      "name": "Engineering",
+      "level": "diploma",
+      "credentials": [
+        "Diploma in Engineering"
+      ],
+      "faculty": "Division of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "engineering transfer",
+        "mechanical",
+        "civil",
+        "electrical"
+      ],
+      "duration": "2 years",
+      "description": "Two-year Diploma in Engineering with guaranteed acceptance into Year 3 of Dalhousie's Bachelor of Engineering; students may instead stay at Saint Mary's for a BSc with Diploma in Engineering.",
+      "experiential": [],
+      "options": [],
+      "admission": "Grade 12 mathematics and science required for Engineering admission",
+      "url": "https://www.smu.ca/future-students/eng-program/diplomainengineering/"
+    },
+    {
+      "name": "Atlantic Canada Studies",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Maritimes",
+        "regional"
+      ],
+      "description": "Undergraduate certificate in Atlantic Canada Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "Chinese Studies",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Chinese",
+        "Mandarin"
+      ],
+      "description": "Undergraduate certificate in Chinese Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "Japanese Studies",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Japanese",
+        "Japan"
+      ],
+      "description": "Undergraduate certificate in Japanese Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "Linguistics",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "language",
+        "linguistics"
+      ],
+      "description": "Undergraduate certificate in Linguistics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "Proficiency in French",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "French",
+        "CPF",
+        "bilingual"
+      ],
+      "description": "Certificate of Proficiency in French (CPF) offered by the Faculty of Arts.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "Spanish Language and Hispanic Culture",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Spanish",
+        "Hispanic"
+      ],
+      "description": "Undergraduate certificate in Spanish Language and Hispanic Culture.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "German Language and Culture",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "German",
+        "language"
+      ],
+      "description": "Undergraduate certificate in German Language and Culture.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/arts/arts-departments-certificates-and-diplomas.html"
+    },
+    {
+      "name": "Honours Equivalency",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "honours",
+        "graduate school preparation"
+      ],
+      "description": "Undergraduate certificate in Honours Equivalency.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/arts/arts-departments-certificates-and-diplomas.html"
+    },
+    {
+      "name": "Health, Wellness and Sport in Society",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Health Sciences",
+      "keywords": [
+        "health",
+        "sport",
+        "wellness"
+      ],
+      "description": "Undergraduate certificate in Health, Wellness and Sport in Society.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/hwss"
+    },
+    {
+      "name": "Human Resources Management",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Business & Economics",
+      "keywords": [
+        "HR",
+        "people management"
+      ],
+      "description": "Undergraduate certificate in Human Resources Management.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/"
+    },
+    {
+      "name": "Computing and Data Analytics",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "data science",
+        "analytics",
+        "programming"
+      ],
+      "description": "Stand-alone version is 6 courses (18 credit hours) for non-majors; Computing Science majors can complete it within their major.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/bsc-programs/certificates/"
+    },
+    {
+      "name": "Forensic Psychology",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Science / Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "forensic",
+        "criminal behaviour",
+        "eyewitness"
+      ],
+      "description": "Can be completed as an add-on to a BA or BSc or separately; topics include eyewitness memory, juror decision-making and forensic risk assessment.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/future-students/ba-programs/certificates/certificateinforensicpsychology/"
+    },
+    {
+      "name": "Forensic Sciences",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "forensics",
+        "crime scene",
+        "CSI"
+      ],
+      "description": "24 credit hours completed concurrently with a BA or BSc Major/Honours; requires a declared major, 30 credit hours completed and a minimum 3.00 CGPA.",
+      "experiential": [],
+      "options": [],
+      "admission": "Declared BA/BSc major, 30 credit hours completed, minimum CGPA 3.00",
+      "url": "https://www.smu.ca/future-students/bsc-programs/certificates/certificateinforensicsciences/"
+    },
+    {
+      "name": "Atlantic Canada Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Maritimes",
+        "regional studies"
+      ],
+      "description": "Master of Arts in Atlantic Canada Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Criminology",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "crime",
+        "justice"
+      ],
+      "description": "Master of Arts in Criminology.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Geography",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "GIS",
+        "human geography"
+      ],
+      "description": "Recently launched Master of Arts in Geography.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Global Development Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "international development",
+        "IDS",
+        "political economy"
+      ],
+      "description": "MA and PhD in Global Development Studies (formerly International Development Studies).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "History",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "research"
+      ],
+      "description": "Master of Arts in History.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Philosophy",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "ethics",
+        "philosophy"
+      ],
+      "description": "Master of Arts in Philosophy.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Theology and Religious Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "religion",
+        "theology"
+      ],
+      "description": "Master of Arts in Theology and Religious Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Women and Gender Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "gender",
+        "feminism"
+      ],
+      "description": "Master of Arts in Women and Gender Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Teaching English",
+      "level": "graduate",
+      "credentials": [
+        "IMTE"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Education",
+      "keywords": [
+        "TESOL",
+        "ESL",
+        "English teaching",
+        "linguistics"
+      ],
+      "description": "International Master of Teaching English.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/"
+    },
+    {
+      "name": "Astronomy",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "astrophysics",
+        "space",
+        "telescope"
+      ],
+      "description": "MSc and PhD in Astronomy.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/science/"
+    },
+    {
+      "name": "Applied Science",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "research",
+        "interdisciplinary science"
+      ],
+      "description": "MSc and PhD in Applied Science.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/science/"
+    },
+    {
+      "name": "Applied Psychology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "industrial organizational",
+        "forensic psychology",
+        "I/O"
+      ],
+      "description": "MSc in Applied Psychology (Forensic and Industrial/Organizational streams); PhD in Industrial/Organizational Psychology.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/science/"
+    },
+    {
+      "name": "Computing and Data Analytics",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "data science",
+        "machine learning",
+        "analytics"
+      ],
+      "description": "Master of Science in Computing and Data Analytics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/science/"
+    },
+    {
+      "name": "Business Administration",
+      "level": "graduate",
+      "credentials": [
+        "MBA",
+        "EMBA",
+        "PhD",
+        "EDBA"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "MBA",
+        "executive MBA",
+        "doctorate",
+        "management"
+      ],
+      "description": "Sobey School MBA (including a CPA stream), Executive MBA, PhD in Business Administration and Executive Doctor of Business Administration.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    },
+    {
+      "name": "Finance",
+      "level": "graduate",
+      "credentials": [
+        "MFin"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "finance",
+        "investments",
+        "CFA"
+      ],
+      "description": "Master of Finance.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    },
+    {
+      "name": "Applied Economics",
+      "level": "graduate",
+      "credentials": [
+        "MAE"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "economics",
+        "econometrics",
+        "policy"
+      ],
+      "description": "Master of Applied Economics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    },
+    {
+      "name": "Business Analytics",
+      "level": "graduate",
+      "credentials": [
+        "MBAN"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "analytics",
+        "data",
+        "AI"
+      ],
+      "description": "Master of Business Analytics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    },
+    {
+      "name": "Technology Entrepreneurship and Innovation",
+      "level": "graduate",
+      "credentials": [
+        "MTEI"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "startup",
+        "innovation",
+        "technology commercialization"
+      ],
+      "description": "Master of Technology Entrepreneurship and Innovation.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    },
+    {
+      "name": "Management - Co-operatives and Credit Unions",
+      "level": "graduate",
+      "credentials": [
+        "MMCCU",
+        "Graduate Diploma"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "co-operatives",
+        "credit unions",
+        "online"
+      ],
+      "description": "Master of Management in Co-operatives and Credit Unions (delivered online) and a Graduate Diploma in Co-op and Credit Union Management.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    },
+    {
+      "name": "Personnel Psychology",
+      "level": "diploma",
+      "credentials": [
+        "Graduate Diploma"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "HR",
+        "personnel",
+        "industrial organizational"
+      ],
+      "description": "Graduate Diploma in Personnel Psychology offered by the Faculty of Science.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://smu-ca-public.courseleaf.com/graduate/faculties/science/"
+    },
+    {
+      "name": "Health Data Analytics",
+      "level": "diploma",
+      "credentials": [
+        "Graduate Diploma"
+      ],
+      "faculty": "Sobey School of Business",
+      "field": "Health Sciences",
+      "keywords": [
+        "health data",
+        "analytics"
+      ],
+      "description": "Graduate Diploma in Health Data Analytics, listed among Saint Mary's graduate programs.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.smu.ca/sobey/graduateprograms/"
+    }
+  ],
+  "sources": [
+    "https://www.smu.ca/future-students/programs/",
+    "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/bachelor-arts---major/",
+    "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-science/bachelor-science---major/",
+    "https://smu-ca-public.courseleaf.com/undergraduate/faculties/sobey-school-business/bachelor-commerce---majors/",
+    "https://smu-ca-public.courseleaf.com/undergraduate/faculties/faculty-arts/minors/",
+    "https://www.smu.ca/future-students/ba-programs/certificates/",
+    "https://www.smu.ca/future-students/bsc-programs/certificates/",
+    "https://smu-ca-public.courseleaf.com/graduate/faculties/arts/",
+    "https://smu-ca-public.courseleaf.com/graduate/faculties/science/",
+    "https://www.smu.ca/sobey/graduateprograms/",
+    "https://www.smu.ca/arts/arts-departments-and-programs.html",
+    "https://www.smu.ca/arts/arts-departments-masters-and-phd.html",
+    "https://www.smu.ca/fgsr/fgsr-current-programs-offered.html",
+    "https://www.smu.ca/future-students/bes-program/",
+    "https://www.smu.ca/future-students/eng-program/diplomainengineering/",
+    "https://www.smu.ca/future-students/bcomm-programs/coop",
+    "https://www.smu.ca/future-students/bsc-programs/coop",
+    "https://www.smu.ca/cel/students/co-operativeeducationstudents/",
+    "https://studio.smu.ca/exchange-programs",
+    "https://www.smu.ca/cel/students/communityservicelearning/",
+    "https://www.smu.ca/academics/undergraduate-tuition-and-fees.html",
+    "https://smu-ca-public.courseleaf.com/undergraduate/recruitment-admission-services/",
+    "https://news.smu.ca/news/2026/12/1/sobey-school-of-business-bachelor-of-commerce-degree-ranked-fifth-in-canada"
+  ],
+  "lastVerified": "2026-12"
+}

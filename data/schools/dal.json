@@ -1,0 +1,2433 @@
+{
+  "id": "dal",
+  "name": "Dalhousie University",
+  "shortName": "Dal",
+  "city": "Halifax",
+  "lat": 44.6366,
+  "lng": -63.5917,
+  "campuses": [
+    "Halifax (Studley)",
+    "Halifax (Carleton)",
+    "Halifax (Sexton)",
+    "Truro/Bible Hill (Agricultural Campus)"
+  ],
+  "founded": 1818,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www.dal.ca",
+  "programsUrl": "https://www.dal.ca/study/programs.html",
+  "summary": "Dalhousie is Nova Scotia's largest university, with campuses in Halifax and an Agricultural Campus in Truro/Bible Hill. It offers undergraduate, professional and graduate programs across faculties including Arts and Social Sciences, Science, Engineering, Computer Science, Management, Health, Agriculture, Architecture and Planning, Dentistry, Law and Medicine.",
+  "highlights": [
+    "Seven CEAB-accredited engineering disciplines after a common two-year core, with optional co-op",
+    "Bachelor of Commerce includes three paid co-op work terms",
+    "Agricultural Campus in Truro/Bible Hill offers Bioveterinary Science, described as the only program of its kind in Canada",
+    "Only combined Biochemistry and Molecular Biology degree in the Maritimes",
+    "Arctic Nursing BScN delivered in Iqaluit with Nunavut Arctic College",
+    "Home to the Schulich School of Law and Atlantic Canada's dental school"
+  ],
+  "tuition": {
+    "year": null,
+    "domesticUndergrad": null,
+    "internationalUndergrad": null,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "Not verified: Dalhousie fee pages could not be accessed during research.",
+    "url": null
+  },
+  "admissions": {
+    "undergradMinimum": "Minimum 70% overall average in Academic English 12 plus four other Grade 12 academic courses (75% and Pre-calculus Math 12 for most BSc programs); admission to many programs is competitive",
+    "gradMinimum": null,
+    "englishRequirement": null,
+    "applicationDeadline": null,
+    "url": "https://www.dal.ca/study/programs.html"
+  },
+  "experiential": [
+    {
+      "type": "coop",
+      "name": "Commerce Co-op",
+      "description": "The BComm builds three paid co-op work terms into the degree.",
+      "url": "https://www.dal.ca/study/programs/undergraduate/commerce-bcomm.html"
+    },
+    {
+      "type": "coop",
+      "name": "Engineering Co-op",
+      "description": "Optional co-op for BEng students across the seven engineering disciplines.",
+      "url": "https://www.dal.ca/study/programs/undergraduate/engineering-beng.html"
+    },
+    {
+      "type": "coop",
+      "name": "Bachelor of Management work term",
+      "description": "BMgmt students can complete an 8-month paid work term and still finish in four years.",
+      "url": "https://www.dal.ca/study/programs/undergraduate/management-bmgmt.html"
+    },
+    {
+      "type": "internship",
+      "name": "Health Promotion internship",
+      "description": "14-week internship in the final year of the Bachelor of Health Promotion.",
+      "url": "https://www.dal.ca/study/programs/undergraduate/health-promotion-bhp-bsc.html"
+    },
+    {
+      "type": "practicum",
+      "name": "Social Work field practicum",
+      "description": "700-hour field practicum in the BSW, on campus or online.",
+      "url": "https://www.dal.ca/study/programs/undergraduate/social-work-bsw.html"
+    },
+    {
+      "type": "research",
+      "name": "Undergraduate research and fieldwork in Biology",
+      "description": "Biology offers hands-on research and fieldwork options.",
+      "url": "https://www.dal.ca/study/programs/undergraduate/biology-bsc-ba.html"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Classics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Greek",
+        "Latin",
+        "ancient history",
+        "Rome"
+      ],
+      "duration": "4 years",
+      "description": "Study of the languages, literature, history and thought of ancient Greece and Rome.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/classics-ba.html"
+    },
+    {
+      "name": "English",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "literature",
+        "writing",
+        "poetry"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a 90- or 120-credit-hour BA, with Honours and Combined Honours options.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/faculty/arts/programs/study-areas-chart.html"
+    },
+    {
+      "name": "French",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "francophone",
+        "language",
+        "Quebec"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a 90- or 120-credit-hour BA, with Honours and Combined Honours options.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/faculty/arts/programs/study-areas-chart.html"
+    },
+    {
+      "name": "German",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "German language",
+        "Europe",
+        "languages"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a 90- or 120-credit-hour BA, with Honours, Combined Honours and a minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/faculty/arts/programs/study-areas-chart.html"
+    },
+    {
+      "name": "Spanish and Latin American Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Spanish",
+        "Latin America",
+        "language",
+        "culture"
+      ],
+      "duration": "4 years",
+      "description": "Spanish language, literature, film, history and culture; offered as a major, minor, Honours and Combined Honours, or a 90-credit BA with a minor in Spanish.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/academics/programs/undergraduate/spanish.html"
+    },
+    {
+      "name": "Italian",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Italy",
+        "language"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a 90-credit-hour BA and as a minor.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/faculty/arts/programs/study-areas-chart.html"
+    },
+    {
+      "name": "Latin American Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Latin America",
+        "area studies"
+      ],
+      "duration": null,
+      "description": "Minor-only subject.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/programs/study-areas-chart.html"
+    },
+    {
+      "name": "European Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Europe",
+        "EU",
+        "languages"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary 120-credit-hour BA and Honours; cannot be combined with another subject as combined honours.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/european-studies-ba.html"
+    },
+    {
+      "name": "History",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "past",
+        "historian",
+        "archives"
+      ],
+      "duration": "4 years",
+      "description": "BA with a concentration/minor (90 credit hours) or a 120-credit-hour major and Honours.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/history-ba.html"
+    },
+    {
+      "name": "Philosophy",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "ethics",
+        "logic",
+        "metaphysics"
+      ],
+      "duration": "4 years",
+      "description": "Philosophy offered as a major, double major, Honours, Combined Honours or minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/philosophy-ba.html"
+    },
+    {
+      "name": "Applied Ethics",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "ethics",
+        "bioethics",
+        "philosophy"
+      ],
+      "duration": null,
+      "description": "Minor in applied ethics.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/applied-ethics-minor.html"
+    },
+    {
+      "name": "Religious Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "religion",
+        "Judaism",
+        "Christianity",
+        "Islam"
+      ],
+      "duration": "4 years",
+      "description": "BA and minor; requirements include courses in Judaism, Christianity and Islam.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/faculty/arts/programs.html"
+    },
+    {
+      "name": "Creative Writing",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "fiction",
+        "poetry",
+        "writing workshop"
+      ],
+      "duration": "4 years",
+      "description": "Workshop-based program taught by published writers; available as a BA, a minor, or a second subject in a double major or combined honours.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/creative-writing-ba.html"
+    },
+    {
+      "name": "Cinema and Media Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "film",
+        "media",
+        "screen studies"
+      ],
+      "duration": "4 years",
+      "description": "BA in cinema and media studies, also as combined honours or a double major; film studies minor available.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/cinema-media-studies-ba.html"
+    },
+    {
+      "name": "Early Modern Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Renaissance",
+        "early modern",
+        "history of ideas"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary study of the early modern period.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/early-modern-studies-ba.html"
+    },
+    {
+      "name": "Black and African Diaspora Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "African diaspora",
+        "Black studies",
+        "race"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary study of Black and African diaspora histories, cultures and experiences; available with a BA or BSc.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/black-african-diaspora-studies-ba-bsc.html"
+    },
+    {
+      "name": "Indigenous Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "Indigenous",
+        "Mi'kmaq",
+        "decolonization"
+      ],
+      "duration": null,
+      "description": "Minor in Indigenous Studies.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/indigenous-studies-minor.html"
+    },
+    {
+      "name": "Gender and Women's Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "feminism",
+        "gender",
+        "equity"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary program focused on feminism, inequality and health; 120-credit major, double major, combined honours or minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/academics/programs/undergraduate/gws.html"
+    },
+    {
+      "name": "International Development Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "global development",
+        "poverty",
+        "NGO"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary study of global development.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/international-development-studies-ba.html"
+    },
+    {
+      "name": "Law, Justice and Society",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "law",
+        "justice",
+        "criminology",
+        "pre-law"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary BA on law and its role in society.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/law-justice-society-ba.html"
+    },
+    {
+      "name": "Political Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "politics",
+        "government",
+        "public policy"
+      ],
+      "duration": "4 years",
+      "description": "Major, double major, minor and Honours options.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/political-science-ba.html"
+    },
+    {
+      "name": "Sociology and Social Anthropology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "anthropology",
+        "society",
+        "culture"
+      ],
+      "duration": "4 years",
+      "description": "BA major, double major, concentrated honours or combined honours.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-ba.html"
+    },
+    {
+      "name": "Sociology and Social Anthropology of Critical Health Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "health",
+        "sociology",
+        "medical anthropology"
+      ],
+      "duration": null,
+      "description": "Minor examining health from sociological and anthropological perspectives.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-critical-health-studies-minor.html"
+    },
+    {
+      "name": "Environment, Sustainability and Society",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "sustainability",
+        "environment",
+        "climate"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary program offered as a 120-credit-hour BA and minor; also a major in the Bachelor of Management.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/faculty/arts/programs.html"
+    },
+    {
+      "name": "Music",
+      "level": "undergraduate",
+      "credentials": [
+        "BMus",
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "performance",
+        "composition",
+        "musicology",
+        "voice"
+      ],
+      "duration": "4 years",
+      "description": "Four-year Bachelor of Music with performance, voice, composition or musicology options; BA Music, combined honours and minors also offered. The BMus is the only direct-entry undergraduate program in FASS.",
+      "experiential": [],
+      "options": [
+        "Honours",
+        "Major",
+        "Joint",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/school-of-performing-arts/programs/music-programs/undergraduate.html"
+    },
+    {
+      "name": "Theatre",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "drama",
+        "theatre",
+        "performance"
+      ],
+      "duration": "4 years",
+      "description": "BA Theatre major or double major, combined honours and minor at the Fountain School of Performing Arts.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Apply to the Bachelor of Arts; minimum 70% overall average; subject declared after starting studies",
+      "url": "https://www.dal.ca/study/programs/undergraduate/theatre-ba.html"
+    },
+    {
+      "name": "Theatre (Acting)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "acting",
+        "drama",
+        "stage"
+      ],
+      "duration": "4 years",
+      "description": "Audition-based BA Honours in acting.",
+      "experiential": [],
+      "options": [
+        "Honours"
+      ],
+      "admission": "Audition required",
+      "url": "https://www.dal.ca/study/programs/undergraduate/theatre-acting-ba.html"
+    },
+    {
+      "name": "Theatre (Stage Design and Technical Theatre)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "set design",
+        "lighting",
+        "technical theatre",
+        "stagecraft"
+      ],
+      "duration": "4 years",
+      "description": "BA Honours in stage design and technical theatre.",
+      "experiential": [],
+      "options": [
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/stage-design-technical-theatre-ba.html"
+    },
+    {
+      "name": "Theatre (Theatre Studies)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "dramaturgy",
+        "playwriting",
+        "directing"
+      ],
+      "duration": "4 years",
+      "description": "Academic theatre degree with creative classes in dramaturgy, playwriting and directing.",
+      "experiential": [],
+      "options": [
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/theatre-studies-ba.html"
+    },
+    {
+      "name": "Theatre (Costume Studies)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "costume design",
+        "wardrobe",
+        "fashion"
+      ],
+      "duration": "4 years",
+      "description": "BA Honours in Theatre with a Costume Studies focus.",
+      "experiential": [],
+      "options": [
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/school-of-performing-arts/programs.html"
+    },
+    {
+      "name": "Science (Undeclared)",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "BSc",
+        "general science",
+        "undeclared"
+      ],
+      "duration": "4 years",
+      "description": "Most BSc students enter the Faculty of Science undeclared and choose a major after first year; the Science2Health pathway helps students meet admission criteria for Nursing, Dentistry, Dental Hygiene, Pharmacy and other health programs.",
+      "experiential": [],
+      "options": [],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/science-bsc.html"
+    },
+    {
+      "name": "Integrated Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "first year",
+        "interdisciplinary science",
+        "explore"
+      ],
+      "duration": "1 year",
+      "description": "One-year Halifax first-year program for students who want to explore science before choosing a major.",
+      "experiential": [],
+      "options": [],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/integrated-science-bsc.html"
+    },
+    {
+      "name": "Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "BA"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "life sciences",
+        "ecology",
+        "genetics"
+      ],
+      "duration": "4 years",
+      "description": "Covers life from genes to ecosystems, with hands-on research and fieldwork options; offered in Halifax and at the Agricultural Campus.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/biology-bsc-ba.html"
+    },
+    {
+      "name": "Marine Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "BA"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "ocean",
+        "marine life",
+        "ecology"
+      ],
+      "duration": "4 years",
+      "description": "First two years of general biology and foundation science, then marine ecology, diversity and physiology.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/marine-biology-bsc-ba.html"
+    },
+    {
+      "name": "Ocean Sciences",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "BA"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "oceanography",
+        "climate",
+        "marine science"
+      ],
+      "duration": "4 years",
+      "description": "Combines biological, chemical, geological and physical oceanography (Department of Oceanography).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/ocean-sciences-bsc.html"
+    },
+    {
+      "name": "Earth Sciences",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "BA"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "geoscience",
+        "environment"
+      ],
+      "duration": "4 years",
+      "description": "Geosciences plus the atmosphere, hydrosphere, oceans and biosphere.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/earth-sciences-bsc.html"
+    },
+    {
+      "name": "Environmental Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environment",
+        "sustainability",
+        "ecology"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary environmental science program in the Department of Earth and Environmental Sciences.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/faculty/science/earth-environmental-sciences/programs/environmental-science.html"
+    },
+    {
+      "name": "Chemistry",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "BA"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "organic",
+        "analytical",
+        "physical chemistry"
+      ],
+      "duration": "4 years",
+      "description": "CSC-accredited program covering inorganic, organic, analytical and physical chemistry.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/chemistry-bsc-ba.html"
+    },
+    {
+      "name": "Physics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "astrophysics",
+        "atmospheric science",
+        "quantum"
+      ],
+      "duration": "4 years",
+      "description": "Department of Physics and Atmospheric Science; first two years include general physics and programming.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/physics-bsc.html"
+    },
+    {
+      "name": "Biochemistry and Molecular Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "biochemistry",
+        "molecular biology",
+        "genetics"
+      ],
+      "duration": "4 years",
+      "description": "The only combined Biochemistry and Molecular Biology degree in the Maritimes.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/biochemistry-bsc.html"
+    },
+    {
+      "name": "Microbiology and Immunology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "microbes",
+        "immunology",
+        "infectious disease"
+      ],
+      "duration": "4 years",
+      "description": "BSc in Microbiology and Immunology offered with the Faculty of Medicine's department.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/faculty/science/explore/departments-programs.html"
+    },
+    {
+      "name": "Neuroscience",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "brain",
+        "neurobiology",
+        "psychology"
+      ],
+      "duration": "4 years",
+      "description": "Department of Psychology and Neuroscience; major, double major, honours, combined honours and minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/neuroscience-bsc-ba.html"
+    },
+    {
+      "name": "Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "mental health",
+        "behaviour",
+        "cognition"
+      ],
+      "duration": "4 years",
+      "description": "The program is the same whether taken as a BSc or BA.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/psychology-bsc-ba.html"
+    },
+    {
+      "name": "Economics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Business & Economics",
+      "keywords": [
+        "markets",
+        "policy",
+        "econometrics"
+      ],
+      "duration": "4 years",
+      "description": "Economics with a BSc or BA.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/economics-bsc.html"
+    },
+    {
+      "name": "Mathematics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "algebra",
+        "calculus"
+      ],
+      "duration": "4 years",
+      "description": "Mathematics with a BSc or BA.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/mathematics-ba-bsc.html"
+    },
+    {
+      "name": "Statistics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "data analysis",
+        "probability",
+        "data science"
+      ],
+      "duration": "4 years",
+      "description": "Department of Mathematics and Statistics; statistics minor of 18-36 credit hours also available.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/statistics-bsc-ba.html"
+    },
+    {
+      "name": "Medical Sciences",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "pre-med",
+        "biomedical",
+        "health"
+      ],
+      "duration": "4 years",
+      "description": "BSc in Medical Sciences for students interested in health and biomedical careers.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Minimum 75% overall average; Academic English 12, Pre-calculus Math 12 and three other academic courses",
+      "url": "https://www.dal.ca/study/programs/undergraduate/medical-sciences-bsc.html"
+    },
+    {
+      "name": "Computer Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "programming",
+        "software",
+        "AI",
+        "computing"
+      ],
+      "duration": "4 years",
+      "description": "BCS in Halifax with September and January starts and six majors: Human-Computer Interaction, Cybersecurity, Artificial Intelligence, Algorithms & Scientific Computing, Software Development and Digital Innovation.",
+      "experiential": [],
+      "options": [],
+      "admission": "Grade 12 Academic Math (Pre-calculus recommended); 70% overall average",
+      "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-bcs.html"
+    },
+    {
+      "name": "Computer Science - Algorithms & Scientific Computing",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "algorithms",
+        "scientific computing",
+        "theory"
+      ],
+      "duration": "4 years",
+      "description": "Major within the Bachelor of Computer Science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Grade 12 Academic Math (Pre-calculus recommended); 70% overall average",
+      "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-algorithms-scientific-computing-bcs.html"
+    },
+    {
+      "name": "Computer Science - Human-Computer Interaction",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "HCI",
+        "UX",
+        "design"
+      ],
+      "duration": "4 years",
+      "description": "Major within the Bachelor of Computer Science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Grade 12 Academic Math (Pre-calculus recommended); 70% overall average",
+      "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-human-computer-interaction-bcs.html"
+    },
+    {
+      "name": "Computer Science - Digital Innovation",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "innovation",
+        "startups",
+        "technology"
+      ],
+      "duration": "4 years",
+      "description": "Major within the Bachelor of Computer Science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Grade 12 Academic Math (Pre-calculus recommended); 70% overall average",
+      "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-digital-innovation-bcs.html"
+    },
+    {
+      "name": "Computer Science - Cybersecurity",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "security",
+        "hacking",
+        "networks"
+      ],
+      "duration": "4 years",
+      "description": "Major within the Bachelor of Computer Science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Grade 12 Academic Math (Pre-calculus recommended); 70% overall average",
+      "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-cybersecurity-bcs.html"
+    },
+    {
+      "name": "Computer Science - Software Development",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "software engineering",
+        "coding",
+        "apps"
+      ],
+      "duration": "4 years",
+      "description": "Major within the Bachelor of Computer Science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": "Grade 12 Academic Math (Pre-calculus recommended); 70% overall average",
+      "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-software-development-bcs.html"
+    },
+    {
+      "name": "Applied Computer Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BACS"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "software development",
+        "project management",
+        "cloud",
+        "mobile"
+      ],
+      "duration": "4 years",
+      "description": "Combines hands-on software development with project management, communication and leadership skills.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/applied-computer-science-bacs.html"
+    },
+    {
+      "name": "Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "engineering",
+        "core engineering",
+        "CEAB"
+      ],
+      "duration": "4 years",
+      "description": "Two-year Core Engineering Program followed by a choice of seven disciplines; CEAB-accredited with optional co-op.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/engineering-beng.html"
+    },
+    {
+      "name": "Chemical Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "process",
+        "chemical",
+        "materials"
+      ],
+      "duration": "4 years",
+      "description": "One of seven BEng disciplines entered after the two-year Core Engineering Program; co-op optional.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/chemical-engineering-beng.html"
+    },
+    {
+      "name": "Civil Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "structures",
+        "infrastructure",
+        "construction"
+      ],
+      "duration": "4 years",
+      "description": "One of seven BEng disciplines entered after the two-year Core Engineering Program; co-op optional.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/civil-engineering-beng.html"
+    },
+    {
+      "name": "Electrical Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "power",
+        "electronics",
+        "circuits"
+      ],
+      "duration": "4 years",
+      "description": "One of seven BEng disciplines entered after the two-year Core Engineering Program; co-op optional.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/electrical-engineering-beng.html"
+    },
+    {
+      "name": "Environmental Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "water",
+        "pollution",
+        "sustainability"
+      ],
+      "duration": "4 years",
+      "description": "One of seven BEng disciplines entered after the two-year Core Engineering Program; co-op optional.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/environmental-engineering-beng.html"
+    },
+    {
+      "name": "Industrial Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "operations",
+        "optimization",
+        "manufacturing"
+      ],
+      "duration": "4 years",
+      "description": "One of seven BEng disciplines entered after the two-year Core Engineering Program; co-op optional.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/industrial-engineering-beng.html"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "mechanics",
+        "design",
+        "robotics"
+      ],
+      "duration": "4 years",
+      "description": "One of seven BEng disciplines entered after the two-year Core Engineering Program; co-op optional.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/mechanical-engineering-beng.html"
+    },
+    {
+      "name": "Computer Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "hardware",
+        "embedded systems",
+        "computing"
+      ],
+      "duration": "4 years",
+      "description": "New BEng in Computer Engineering (Department of Electrical and Computer Engineering) starting fall 2025.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/electrical/current-students/undergraduate-students/program-curriculums.html"
+    },
+    {
+      "name": "Engineering (Diploma)",
+      "level": "diploma",
+      "credentials": [
+        "DipEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "engineering transfer",
+        "first two years",
+        "diploma"
+      ],
+      "duration": null,
+      "description": "Diploma in Engineering pathway linked to the BEng.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/engineering-beng-dip-eng.html"
+    },
+    {
+      "name": "Commerce",
+      "level": "undergraduate",
+      "credentials": [
+        "BComm"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Business & Economics",
+      "keywords": [
+        "business",
+        "accounting",
+        "finance",
+        "marketing"
+      ],
+      "duration": "4 years",
+      "description": "Bachelor of Commerce with three paid co-op work terms built in.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/commerce-bcomm.html"
+    },
+    {
+      "name": "Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BMgmt"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Business & Economics",
+      "keywords": [
+        "management",
+        "leadership",
+        "entrepreneurship",
+        "public sector"
+      ],
+      "duration": "4 years",
+      "description": "Two-year core then majors in Entrepreneurship & Innovation, Leadership and Organizations, Managing Data and Information, Public Sector Management, or Environment, Sustainability and Society; optional 8-month paid work term.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": "Minimum 70% overall average; Academic English 12, Academic Math 12 and three additional academic subjects",
+      "url": "https://www.dal.ca/study/programs/undergraduate/management-bmgmt.html"
+    },
+    {
+      "name": "Recreation and Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Recreation)",
+        "BMgmt"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Health Sciences",
+      "keywords": [
+        "recreation",
+        "leisure",
+        "sport management"
+      ],
+      "duration": null,
+      "description": "Combined Bachelor of Science (Recreation) and Bachelor of Management.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/management/programs/undergraduate-programs.html"
+    },
+    {
+      "name": "Nursing",
+      "level": "undergraduate",
+      "credentials": [
+        "BScN"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Nursing",
+      "keywords": [
+        "RN",
+        "nurse",
+        "NCLEX"
+      ],
+      "duration": "3 years (2 years with prior university study)",
+      "description": "CASN-accredited BScN in Halifax or Yarmouth; graduates may write the NCLEX-RN.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/nursing-bscn.html"
+    },
+    {
+      "name": "Arctic Nursing",
+      "level": "undergraduate",
+      "credentials": [
+        "BScN"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Nursing",
+      "keywords": [
+        "Nunavut",
+        "northern nursing",
+        "Iqaluit"
+      ],
+      "duration": "4 years",
+      "description": "Four-year BScN delivered in Iqaluit with Nunavut Arctic College.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/arctic-nursing-bscn.html"
+    },
+    {
+      "name": "Health Promotion",
+      "level": "undergraduate",
+      "credentials": [
+        "BHP"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "public health",
+        "wellness",
+        "community health"
+      ],
+      "duration": "4 years",
+      "description": "IUHPE-accredited program in Halifax admitting 50 students a year; includes a 14-week final-year internship.",
+      "experiential": [
+        "internship"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/health-promotion-bhp-bsc.html"
+    },
+    {
+      "name": "Kinesiology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "exercise science",
+        "physical activity",
+        "sport"
+      ],
+      "duration": "4 years",
+      "description": "Four-year BSc with three professional streams in the upper years.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/kinesiology-bsc.html"
+    },
+    {
+      "name": "Social Work",
+      "level": "undergraduate",
+      "credentials": [
+        "BSW"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Social Sciences",
+      "keywords": [
+        "social worker",
+        "community",
+        "counselling"
+      ],
+      "duration": null,
+      "description": "CASWE-accredited BSW offered on campus in Halifax or online, with a 700-hour field practicum.",
+      "experiential": [
+        "practicum"
+      ],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/social-work-bsw.html"
+    },
+    {
+      "name": "Health Sciences (Respiratory Therapy)",
+      "level": "undergraduate",
+      "credentials": [
+        "BHSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "respiratory therapist",
+        "RRT",
+        "critical care"
+      ],
+      "duration": "4 years",
+      "description": "Four-year entry-level BHSc in respiratory therapy (about 24 seats a year).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/respiratory-therapy-bhsc.html"
+    },
+    {
+      "name": "Health Sciences (Diagnostic Medical Ultrasound)",
+      "level": "undergraduate",
+      "credentials": [
+        "BHSc",
+        "Certificate"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "sonography",
+        "ultrasound",
+        "imaging"
+      ],
+      "duration": "4 years",
+      "description": "Four-year entry-level BHSc in ultrasound (about 16 seats); optional 15-credit vascular ultrasound certificate.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/diagnostic-medical-ultrasound-bhsc.html"
+    },
+    {
+      "name": "Health Sciences (Radiological Technology)",
+      "level": "undergraduate",
+      "credentials": [
+        "BHSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "radiography",
+        "x-ray",
+        "medical imaging"
+      ],
+      "duration": "4 years",
+      "description": "Four-year entry-level BHSc in radiological technology (about 26 seats).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/health-sciences/programs/undergraduate-programs/radiological-technology.html"
+    },
+    {
+      "name": "Health Sciences (Nuclear Medicine Technology)",
+      "level": "undergraduate",
+      "credentials": [
+        "BHSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "nuclear medicine",
+        "PET",
+        "imaging"
+      ],
+      "duration": "4 years",
+      "description": "Four-year entry-level BHSc in nuclear medicine (about 8 seats).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/health-sciences/programs/undergraduate-programs.html"
+    },
+    {
+      "name": "Health Sciences (Post-Diploma)",
+      "level": "undergraduate",
+      "credentials": [
+        "BHSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "post-diploma",
+        "degree completion",
+        "medical laboratory"
+      ],
+      "duration": null,
+      "description": "BHSc for practising health professionals with a diploma, including medical laboratory technology.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/health-sciences-post-diploma-bhsc.html"
+    },
+    {
+      "name": "Pharmacy",
+      "level": "graduate",
+      "credentials": [
+        "PharmD"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "pharmacist",
+        "pharmacy",
+        "drugs"
+      ],
+      "duration": "4 years",
+      "description": "Four-year, full-time entry-to-practice PharmD in Halifax (College of Pharmacy); open to Canadian citizens/permanent residents with Maritime preference.",
+      "experiential": [],
+      "options": [],
+      "admission": "Pre-requisite university courses with at least 70% in each; minimum cumulative GPA 2.7; interview (40% of score)",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/pharmacy-pharm-d.html"
+    },
+    {
+      "name": "Dental Hygiene",
+      "level": "undergraduate",
+      "credentials": [
+        "BDH"
+      ],
+      "faculty": "Faculty of Dentistry",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "dental hygienist",
+        "oral health",
+        "clinic"
+      ],
+      "duration": "2 years",
+      "description": "Two-year Bachelor of Dental Hygiene (replaced the DDH/BDH structure from September 2025); BDH Honours admissions suspended for 2026-27.",
+      "experiential": [],
+      "options": [],
+      "admission": "Application deadline February 15",
+      "url": "https://www.dal.ca/faculty/dentistry/programs.html"
+    },
+    {
+      "name": "Dentistry",
+      "level": "graduate",
+      "credentials": [
+        "DDS"
+      ],
+      "faculty": "Faculty of Dentistry",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "dentist",
+        "oral health",
+        "DDS"
+      ],
+      "duration": "4 years",
+      "description": "Four-year DDS; a three-year DDS Qualifying Program serves internationally trained dentists who are Canadian citizens or permanent residents.",
+      "experiential": [],
+      "options": [],
+      "admission": "Application deadline October 1",
+      "url": "https://www.dal.ca/faculty/dentistry/programs.html"
+    },
+    {
+      "name": "Law",
+      "level": "graduate",
+      "credentials": [
+        "JD",
+        "JD/MPA",
+        "JD/MI",
+        "JD/MHA"
+      ],
+      "faculty": "Schulich School of Law",
+      "field": "Law",
+      "keywords": [
+        "lawyer",
+        "law school",
+        "LSAT",
+        "legal"
+      ],
+      "duration": "3 years",
+      "description": "Juris Doctor at the Schulich School of Law, with combined JD/MPA, JD/MI and JD/MHA options.",
+      "experiential": [],
+      "options": [],
+      "admission": "Undergraduate degree (or within a year of one) plus LSAT; average incoming GPA about 3.7/4.3 and LSAT 161-164",
+      "url": "https://www.dal.ca/faculty/law/admissions.html"
+    },
+    {
+      "name": "Medicine",
+      "level": "graduate",
+      "credentials": [
+        "MD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "doctor",
+        "physician",
+        "medical school"
+      ],
+      "duration": null,
+      "description": "Doctor of Medicine program of Dalhousie's Faculty of Medicine.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://medicine.dal.ca/"
+    },
+    {
+      "name": "Environmental Design Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BEDS"
+      ],
+      "faculty": "Faculty of Architecture and Planning",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "architecture",
+        "design",
+        "pre-MArch"
+      ],
+      "duration": "2 years (after 2 years of prior university study)",
+      "description": "Years 3-4 of the professional architecture path, followed by the MArch; entry after two years of university courses in any subject.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/architecture-planning/school-of-architecture/programs/beds-march-program.html"
+    },
+    {
+      "name": "Community Design",
+      "level": "undergraduate",
+      "credentials": [
+        "BCD",
+        "BCD Honours"
+      ],
+      "faculty": "Faculty of Architecture and Planning",
+      "field": "Social Sciences",
+      "keywords": [
+        "urban planning",
+        "planning",
+        "sustainability",
+        "cities"
+      ],
+      "duration": "4 years (3-year general option)",
+      "description": "Honours BCD (Environmental Planning, or double major with Sustainability) is a CIP-recognized first professional planning degree.",
+      "experiential": [],
+      "options": [
+        "Honours",
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/community-design-bcd.html"
+    },
+    {
+      "name": "Landscape Architecture",
+      "level": "undergraduate",
+      "credentials": [
+        "BLA"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "landscape design",
+        "urban design",
+        "horticulture"
+      ],
+      "duration": null,
+      "description": "Bachelor of Landscape Architecture.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/landscape-architecture-bla.html"
+    },
+    {
+      "name": "Agriculture",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "agriculture",
+        "farming",
+        "food",
+        "Truro"
+      ],
+      "duration": "4 years",
+      "description": "Full-time BSc (Agr) at the Agricultural Campus; majors include Agricultural Business, Agricultural Economics, Animal Science, Aquaculture, Environmental Sciences, Integrated Environmental Management and Plant Science; double majors possible.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "name": "Agricultural Business",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Business & Economics",
+      "keywords": [
+        "agribusiness",
+        "farm management"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Agr) major in agricultural business.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/academics/programs/undergraduate/agricultural-business.html"
+    },
+    {
+      "name": "Agricultural Economics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Business & Economics",
+      "keywords": [
+        "trade",
+        "policy",
+        "resource economics"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Agr) major covering production, market, trade, policy, resource and environmental economics.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "name": "Animal Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "livestock",
+        "animal nutrition",
+        "dairy"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Agr) major in animal science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "name": "Aquaculture",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "fish farming",
+        "aquatic",
+        "seafood"
+      ],
+      "duration": "4 years",
+      "description": "Hands-on BSc (Agr) major preparing students for global careers in aquatic agri-food.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "name": "Plant Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "crops",
+        "agronomy",
+        "horticulture"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Agr) major in plant science.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "name": "Environmental Sciences (Agriculture)",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environment",
+        "soil",
+        "sustainability"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Agr) major in environmental sciences.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html"
+    },
+    {
+      "name": "Integrated Environmental Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc (Agr)"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environmental management",
+        "conservation",
+        "land use"
+      ],
+      "duration": "4 years",
+      "description": "Environmental management degree at the Agricultural Campus.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/integrated-environmental-management-bsc.html"
+    },
+    {
+      "name": "Bioveterinary Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "pre-vet",
+        "animal health",
+        "veterinary"
+      ],
+      "duration": "4 years",
+      "description": "Described by Dalhousie as the only program of its kind in Canada; offered at the Truro campus.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/dal/agriculture-and-more.html"
+    },
+    {
+      "name": "Small Business Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BTech"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Business & Economics",
+      "keywords": [
+        "small business",
+        "entrepreneurship",
+        "diploma to degree"
+      ],
+      "duration": "2 years (after a diploma)",
+      "description": "Degree completion for technical diploma graduates: two extra years turn a college diploma into a degree.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/small-business-management-btech.html"
+    },
+    {
+      "name": "Business Management",
+      "level": "diploma",
+      "credentials": [
+        "DipTech"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Business & Economics",
+      "keywords": [
+        "farm management",
+        "dairy",
+        "agri-food sales"
+      ],
+      "duration": "2 years",
+      "description": "Two-year diploma at the Agricultural Campus with Dairy Farming or Agriculture specializations.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/business-management-diptech.html"
+    },
+    {
+      "name": "Veterinary Technology",
+      "level": "diploma",
+      "credentials": [
+        "DipTech"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "vet tech",
+        "animal care",
+        "companion animals"
+      ],
+      "duration": "2 years",
+      "description": "CVMA-accredited diploma oriented mainly to companion animals.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/veterinary-technology-diptech.html"
+    },
+    {
+      "name": "Managed Landscapes",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "horticulture",
+        "landscaping",
+        "gardens"
+      ],
+      "duration": "2 years",
+      "description": "Two-year landscape horticulture and management diploma; a Certified Horticultural Technician integrated program with training in campus gardens.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/managed-landscapes-diploma.html"
+    },
+    {
+      "name": "Landscape Horticulture",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "landscape construction",
+        "horticulture",
+        "design"
+      ],
+      "duration": "2 years",
+      "description": "Two-year program in landscape design, construction and maintenance with electives.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/undergraduate/landscape-horticulture-diploma.html"
+    }
+  ],
+  "sources": [
+    "https://medicine.dal.ca/",
+    "https://www.dal.ca/academics/programs/undergraduate/agricultural-business.html",
+    "https://www.dal.ca/academics/programs/undergraduate/gws.html",
+    "https://www.dal.ca/academics/programs/undergraduate/spanish.html",
+    "https://www.dal.ca/dal/agriculture-and-more.html",
+    "https://www.dal.ca/faculty/architecture-planning/school-of-architecture/programs/beds-march-program.html",
+    "https://www.dal.ca/faculty/arts/programs.html",
+    "https://www.dal.ca/faculty/arts/programs/study-areas-chart.html",
+    "https://www.dal.ca/faculty/arts/school-of-performing-arts/programs.html",
+    "https://www.dal.ca/faculty/arts/school-of-performing-arts/programs/music-programs/undergraduate.html",
+    "https://www.dal.ca/faculty/dentistry/programs.html",
+    "https://www.dal.ca/faculty/engineering/electrical/current-students/undergraduate-students/program-curriculums.html",
+    "https://www.dal.ca/faculty/health/health-sciences/programs.html",
+    "https://www.dal.ca/faculty/health/health-sciences/programs/undergraduate-programs.html",
+    "https://www.dal.ca/faculty/health/health-sciences/programs/undergraduate-programs/radiological-technology.html",
+    "https://www.dal.ca/faculty/health/pharmacy/programs/undergraduate-program/admissions-requirements.html",
+    "https://www.dal.ca/faculty/law/admissions.html",
+    "https://www.dal.ca/faculty/law/admissions/jd-admissions/how-to-apply.html",
+    "https://www.dal.ca/faculty/management/programs/undergraduate-programs.html",
+    "https://www.dal.ca/faculty/science/earth-environmental-sciences/programs/environmental-science.html",
+    "https://www.dal.ca/faculty/science/explore/departments-programs.html",
+    "https://www.dal.ca/study/programs.html",
+    "https://www.dal.ca/study/programs/graduate-professional/pharmacy-pharm-d.html",
+    "https://www.dal.ca/study/programs/undergraduate/agriculture-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/applied-computer-science-bacs.html",
+    "https://www.dal.ca/study/programs/undergraduate/applied-ethics-minor.html",
+    "https://www.dal.ca/study/programs/undergraduate/arctic-nursing-bscn.html",
+    "https://www.dal.ca/study/programs/undergraduate/biochemistry-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/biology-bsc-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/black-african-diaspora-studies-ba-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/business-management-diptech.html",
+    "https://www.dal.ca/study/programs/undergraduate/chemical-engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/chemistry-bsc-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/cinema-media-studies-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/civil-engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/classics-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/commerce-bcomm.html",
+    "https://www.dal.ca/study/programs/undergraduate/community-design-bcd.html",
+    "https://www.dal.ca/study/programs/undergraduate/computer-science-algorithms-scientific-computing-bcs.html",
+    "https://www.dal.ca/study/programs/undergraduate/computer-science-bcs.html",
+    "https://www.dal.ca/study/programs/undergraduate/computer-science-cybersecurity-bcs.html",
+    "https://www.dal.ca/study/programs/undergraduate/computer-science-digital-innovation-bcs.html",
+    "https://www.dal.ca/study/programs/undergraduate/computer-science-human-computer-interaction-bcs.html",
+    "https://www.dal.ca/study/programs/undergraduate/computer-science-software-development-bcs.html",
+    "https://www.dal.ca/study/programs/undergraduate/creative-writing-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/diagnostic-medical-ultrasound-bhsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/early-modern-studies-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/earth-sciences-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/economics-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/electrical-engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/engineering-beng-dip-eng.html",
+    "https://www.dal.ca/study/programs/undergraduate/engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/environmental-engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/european-studies-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/health-promotion-bhp-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/health-sciences-post-diploma-bhsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/history-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/indigenous-studies-minor.html",
+    "https://www.dal.ca/study/programs/undergraduate/industrial-engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/integrated-environmental-management-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/integrated-science-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/international-development-studies-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/kinesiology-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/landscape-architecture-bla.html",
+    "https://www.dal.ca/study/programs/undergraduate/landscape-horticulture-diploma.html",
+    "https://www.dal.ca/study/programs/undergraduate/law-justice-society-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/managed-landscapes-diploma.html",
+    "https://www.dal.ca/study/programs/undergraduate/management-bmgmt.html",
+    "https://www.dal.ca/study/programs/undergraduate/marine-biology-bsc-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/mathematics-ba-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/mechanical-engineering-beng.html",
+    "https://www.dal.ca/study/programs/undergraduate/medical-sciences-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/neuroscience-bsc-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/nursing-bscn.html",
+    "https://www.dal.ca/study/programs/undergraduate/ocean-sciences-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/philosophy-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/physics-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/political-science-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/psychology-bsc-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/respiratory-therapy-bhsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/science-bsc.html",
+    "https://www.dal.ca/study/programs/undergraduate/small-business-management-btech.html",
+    "https://www.dal.ca/study/programs/undergraduate/social-work-bsw.html",
+    "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/sociology-social-anthropology-critical-health-studies-minor.html",
+    "https://www.dal.ca/study/programs/undergraduate/stage-design-technical-theatre-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/statistics-bsc-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/theatre-acting-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/theatre-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/theatre-studies-ba.html",
+    "https://www.dal.ca/study/programs/undergraduate/veterinary-technology-diptech.html"
+  ],
+  "lastVerified": "2026-12"
+}

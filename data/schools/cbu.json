@@ -1,0 +1,1414 @@
+{
+  "id": "cbu",
+  "name": "Cape Breton University",
+  "shortName": "CBU",
+  "city": "Sydney",
+  "lat": 46.1676,
+  "lng": -60.0961,
+  "campuses": [
+    "Sydney"
+  ],
+  "founded": 1974,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www.cbu.ca",
+  "programsUrl": "https://www.cbu.ca/academics/programs/",
+  "summary": "Cape Breton University is a public university in Sydney, Nova Scotia, organized into the Schools of Arts and Social Sciences, Education and Health, Nursing, Science and Technology, and the Shannon School of Business. It is known for programs rooted in Cape Breton culture (Mi'kmaq Studies, Gaelic, Folklore, traditional music), applied engineering technology and public health, and its MBA in Community Economic Development.",
+  "highlights": [
+    "BACS Music is described as Canada's only undergraduate program focused on traditional and tradition-based popular music",
+    "MBA in Community Economic Development offered since 1997, delivered in Sydney and off-campus sites",
+    "Bachelor of Health Sciences (Public Health) graduates are eligible to pursue the CPHI(C) credential",
+    "Accelerated 16-month BSW, one of two accredited social work programs in Nova Scotia",
+    "Bachelor of Technology (Nautical Science) offered with the Canadian Coast Guard Academy",
+    "Bachelor of Hospitality and Tourism Management is SMART+ accredited by Tourism HR Canada"
+  ],
+  "tuition": {
+    "year": "2026-27",
+    "domesticUndergrad": null,
+    "internationalUndergrad": null,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "Per-year figures could not be verified. Graduate tuition page lists the MBA in Community Economic Development at about $39,246 for Nova Scotia residents (2026-27, program total).",
+    "url": "https://www.cbu.ca/current-students/student-finance-hub/tuition-and-fees/"
+  },
+  "admissions": {
+    "undergradMinimum": null,
+    "gradMinimum": "Varies by program; e.g. MEd requires an undergraduate degree with a minimum 70% average in the last 30 credits",
+    "englishRequirement": null,
+    "applicationDeadline": "Varies by program and intake (e.g. BSW Fall 2027: January 15, 2027; BScN Spring 2027: February 1, 2027; BHS and BET Winter 2027: December 15, 2026)",
+    "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+  },
+  "experiential": [],
+  "programs": [
+    {
+      "name": "Arts (General)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "liberal arts",
+        "humanities",
+        "social sciences"
+      ],
+      "duration": null,
+      "description": "Bachelor of Arts spanning the arts, humanities and social sciences; students choose majors, concentrations and minors.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-arts-ba/"
+    },
+    {
+      "name": "Arts Community Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "community studies",
+        "BACS",
+        "community development"
+      ],
+      "duration": null,
+      "description": "Bachelor of Arts Community Studies; first year can be taken at the Gaelic College in Mabou with the remainder on the Sydney campus. An online option is listed.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-arts-community-studies-bacs/"
+    },
+    {
+      "name": "Science (General)",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "science",
+        "general science"
+      ],
+      "duration": "3-4 years",
+      "description": "Three-year general BSc plus three- and four-year programs focused on biology, chemistry, mathematics or psychology, with combined programs in engineering.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-science/"
+    },
+    {
+      "name": "Arts and Science in Environment",
+      "level": "undergraduate",
+      "credentials": [
+        "BASE"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environment",
+        "sustainability",
+        "environmental science",
+        "BASE"
+      ],
+      "duration": "4 years",
+      "description": "CBU's first fully interdisciplinary degree, combining science and arts/social science courses and drawing on Cape Breton Island's natural resources; Mi'kmaq Studies courses can count toward the degree.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-arts-and-science-in-environment/"
+    },
+    {
+      "name": "Anthropology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS",
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "anthropology",
+        "archaeology",
+        "culture"
+      ],
+      "duration": null,
+      "description": "Four-field approach to anthropology.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/anthropology/"
+    },
+    {
+      "name": "Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "biology",
+        "life sciences",
+        "ecology"
+      ],
+      "duration": null,
+      "description": "Study of living organisms in the School of Science and Technology.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/biology/"
+    },
+    {
+      "name": "Chemistry",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "chemistry",
+        "lab science"
+      ],
+      "duration": null,
+      "description": "Chemistry major or minor within the BSc; can be combined with an engineering diploma via the Engineering Transfer route.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/chemistry/"
+    },
+    {
+      "name": "Communication",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "communication",
+        "media studies",
+        "cultural studies"
+      ],
+      "duration": null,
+      "description": "Interpersonal and public communication, media studies and cultural studies.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/communication/"
+    },
+    {
+      "name": "English",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS",
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "english",
+        "literature",
+        "writing"
+      ],
+      "duration": null,
+      "description": "English offered as a concentration, major, major with specialization or minor.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/english/"
+    },
+    {
+      "name": "Folklore",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS",
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "folklore",
+        "ethnography",
+        "oral history",
+        "Celtic"
+      ],
+      "duration": null,
+      "description": "Draws on local Mi'kmaq, Scottish Gaelic and Acadian traditions, with ethnographic fieldwork, a Digitization Lab and access to the Beaton Institute archives.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/folklore/"
+    },
+    {
+      "name": "French",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "french",
+        "language",
+        "linguistics"
+      ],
+      "duration": null,
+      "description": "French language from basic to advanced levels plus literature, culture and linguistics.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/french/"
+    },
+    {
+      "name": "Gaelic",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Gaelic",
+        "Gàidhlig",
+        "Celtic",
+        "language"
+      ],
+      "duration": null,
+      "description": "Emphasizes the local Nova Scotia Gaelic dialect using the Gàidhlig aig Baile method; minor in a BA or BACS.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/gaelic/"
+    },
+    {
+      "name": "Gaelic Language & Cultural Sustainability",
+      "level": "undergraduate",
+      "credentials": [
+        "BACS",
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Gaelic",
+        "cultural sustainability",
+        "Celtic",
+        "language revitalization"
+      ],
+      "duration": null,
+      "description": "48-credit major within the BACS, with optional 30-credit certificates in Gaelic Language and/or Cultural Sustainability.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/gaelic-language-cultural-sustainability/"
+    },
+    {
+      "name": "Gender and Women's Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "gender studies",
+        "women's studies",
+        "feminism"
+      ],
+      "duration": null,
+      "description": "Minor available within the BA and BACS.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/gender-and-womens-studies/"
+    },
+    {
+      "name": "History",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS",
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "research",
+        "heritage"
+      ],
+      "duration": null,
+      "description": "History taught by award-winning teachers and researchers, building research and communication skills.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/history/"
+    },
+    {
+      "name": "Mathematics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "statistics",
+        "applied math"
+      ],
+      "duration": null,
+      "description": "Pure and applied mathematics including graph theory, differential equations, statistics and numerical analysis, with a programming component.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/mathematics/"
+    },
+    {
+      "name": "Mi'kmaq Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Mi'kmaq",
+        "Mi'kmaw",
+        "Indigenous studies",
+        "L'nu"
+      ],
+      "duration": null,
+      "description": "Mi'kmaw language and culture plus politics, history and governance; courses offered for over 30 years and open to all students.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/mikmaq-studies/"
+    },
+    {
+      "name": "Music",
+      "level": "undergraduate",
+      "credentials": [
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "music",
+        "traditional music",
+        "Celtic music",
+        "fiddle"
+      ],
+      "duration": null,
+      "description": "BACS music major described as the only undergraduate program in Canada focused on traditional and tradition-based popular music.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/music/"
+    },
+    {
+      "name": "Philosophy",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "philosophy",
+        "ethics",
+        "logic"
+      ],
+      "duration": null,
+      "description": "Case-study approach to problems in law, business and other areas.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/philosophy/"
+    },
+    {
+      "name": "Political Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS",
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "politics",
+        "government",
+        "public policy"
+      ],
+      "duration": null,
+      "description": "Political science offered as a concentration, major or minor.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/political-science/"
+    },
+    {
+      "name": "Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS",
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Social Sciences",
+      "keywords": [
+        "psychology",
+        "behaviour",
+        "mental health"
+      ],
+      "duration": null,
+      "description": "Focus on individual behaviour; prepares students for graduate school or professional programs.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/psychology/"
+    },
+    {
+      "name": "Religious Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "religion",
+        "world religions",
+        "theology"
+      ],
+      "duration": null,
+      "description": "Concentration or minor; can count toward an area major.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/religious-studies/"
+    },
+    {
+      "name": "Sociology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "gender",
+        "family",
+        "society"
+      ],
+      "duration": null,
+      "description": "Faculty research includes family, gender, identity and sexuality, feminist and queer theory.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/sociology/"
+    },
+    {
+      "name": "Sport and Physical Activity Leadership",
+      "level": "undergraduate",
+      "credentials": [
+        "BACS"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Health Sciences",
+      "keywords": [
+        "sport",
+        "recreation",
+        "physical activity",
+        "coaching"
+      ],
+      "duration": null,
+      "description": "BACS area offered as a concentration, major or honours.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Major",
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/sport-and-physical-activity-leadership/"
+    },
+    {
+      "name": "Business Administration",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "business",
+        "management",
+        "marketing",
+        "economics"
+      ],
+      "duration": null,
+      "description": "BBA from the Shannon School of Business; students can complete all 14 prerequisites for direct admission to the CPA Professional Education Program.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-business-administration-bba/"
+    },
+    {
+      "name": "Accounting",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "accounting",
+        "CPA",
+        "audit"
+      ],
+      "duration": null,
+      "description": "Accounting major within the BBA.",
+      "experiential": [],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/"
+    },
+    {
+      "name": "Finance",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "finance",
+        "banking",
+        "investment"
+      ],
+      "duration": null,
+      "description": "BBA concentration preparing students for careers in financial services.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/finance/"
+    },
+    {
+      "name": "Hospitality and Tourism Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BHTM"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "tourism",
+        "hospitality",
+        "hotel management"
+      ],
+      "duration": "3 years",
+      "description": "Three-year degree combining tourism, hospitality and business; SMART+ accredited by Tourism HR Canada.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-hospitality-and-tourism-management/"
+    },
+    {
+      "name": "Engineering Technology - Chemical",
+      "level": "undergraduate",
+      "credentials": [
+        "BET"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "chemical engineering technology",
+        "process"
+      ],
+      "duration": "3-4 years",
+      "description": "Chemical stream of the Bachelor of Engineering Technology (does not lead directly to a P.Eng designation).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/chemical/"
+    },
+    {
+      "name": "Engineering Technology - Electronics & Controls",
+      "level": "undergraduate",
+      "credentials": [
+        "BET"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "electronics",
+        "instrumentation",
+        "automation",
+        "controls"
+      ],
+      "duration": "3-4 years",
+      "description": "BET stream in electronics, instrumentation and industrial automation.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/electronics-controls/"
+    },
+    {
+      "name": "Engineering Technology - Environmental Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BET"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "environmental technology",
+        "environmental engineering"
+      ],
+      "duration": "3-4 years",
+      "description": "BET stream applying science and technology to assessing and protecting the natural environment.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/environmental-studies/"
+    },
+    {
+      "name": "Engineering Technology - Manufacturing",
+      "level": "undergraduate",
+      "credentials": [
+        "BET"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "manufacturing",
+        "automation",
+        "quality",
+        "production"
+      ],
+      "duration": "3-4 years",
+      "description": "BET stream covering manufacturing systems, automation, quality and production; open to holders of a prior technical diploma.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/manufacturing/"
+    },
+    {
+      "name": "Engineering Technology - Mechanical",
+      "level": "undergraduate",
+      "credentials": [
+        "BET"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "mechanical",
+        "design",
+        "machining"
+      ],
+      "duration": "3-4 years",
+      "description": "BET stream in mechanical design and manufacturing.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/mechanical/"
+    },
+    {
+      "name": "Engineering (Transfer)",
+      "level": "undergraduate",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "engineering",
+        "Dalhousie",
+        "transfer"
+      ],
+      "duration": "2 years",
+      "description": "First two years of all seven Dalhousie engineering disciplines, completed at Dalhousie University.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-engineering-transfer/"
+    },
+    {
+      "name": "Nautical Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BTech"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Engineering",
+      "keywords": [
+        "nautical",
+        "marine",
+        "Coast Guard",
+        "navigation"
+      ],
+      "duration": "4 years",
+      "description": "Bachelor of Technology offered with the Canadian Coast Guard Academy, focused on marine safety and environmental protection; apply through the Academy.",
+      "experiential": [],
+      "options": [],
+      "admission": "Apply directly through the Canadian Coast Guard Academy",
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-technology-nautical-science/"
+    },
+    {
+      "name": "Nursing",
+      "level": "undergraduate",
+      "credentials": [
+        "BScN"
+      ],
+      "faculty": "School of Nursing",
+      "field": "Nursing",
+      "keywords": [
+        "nursing",
+        "RN",
+        "BScN"
+      ],
+      "duration": null,
+      "description": "Bachelor of Science, Nursing; 10 seats reserved for L'nu/Indigenous students.",
+      "experiential": [],
+      "options": [],
+      "admission": "Direct entry: English 12, Mathematics 12, two Grade 12 sciences (Chemistry, Physics or Biology) and one more Grade 12 course; minimum 70% average",
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-science-nursing/"
+    },
+    {
+      "name": "Education",
+      "level": "undergraduate",
+      "credentials": [
+        "BEd"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "teaching",
+        "teacher education",
+        "BEd"
+      ],
+      "duration": null,
+      "description": "Bachelor of Education offered on campus and online, with L'nu/Indigenous Education as an elective theme.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-education/"
+    },
+    {
+      "name": "Health Sciences (Public Health)",
+      "level": "undergraduate",
+      "credentials": [
+        "BHS"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "public health",
+        "environmental health",
+        "public health inspector",
+        "CPHI"
+      ],
+      "duration": null,
+      "description": "Environmental/public health degree; graduates are eligible to pursue the CPHI(C) credential.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-health-sciences-public-health/"
+    },
+    {
+      "name": "Social Work",
+      "level": "undergraduate",
+      "credentials": [
+        "BSW"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Social Sciences",
+      "keywords": [
+        "social work",
+        "BSW",
+        "practicum"
+      ],
+      "duration": "16 months",
+      "description": "Accelerated 60-credit post-baccalaureate BSW, CASWE-accredited, with two field practicums totalling 700 hours.",
+      "experiential": [
+        "practicum"
+      ],
+      "options": [],
+      "admission": "Completed undergraduate degree of at least 90 credits (e.g. BA or BACS)",
+      "url": "https://www.cbu.ca/academics/programs/bachelor-of-social-work/"
+    },
+    {
+      "name": "Mi'kmaw Cultural Tourism",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "Mi'kmaw",
+        "Indigenous tourism",
+        "cultural tourism"
+      ],
+      "duration": null,
+      "description": "18-credit embedded, land-based, Elder-linked certificate that can be added to a BA, BACS, BBA, BSc, BASE or BHTM.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/certificate-in-mikmaw-cultural-tourism/"
+    },
+    {
+      "name": "Foundations of Computer Science",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "computer science",
+        "programming",
+        "coding"
+      ],
+      "duration": null,
+      "description": "Certificate in foundations of computer science listed on CBU's program directory.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/"
+    },
+    {
+      "name": "Ethnomusicology",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "ethnomusicology"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Public and Digital History",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "public",
+        "digital",
+        "history"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Professional, Creative, and Content Writing",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "professional",
+        "creative",
+        "content",
+        "writing"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Social Research",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "social",
+        "research"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Theatre Arts",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "theatre",
+        "arts"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Quantitative and Qualitative Psychology Research Methods",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": null,
+      "field": "Social Sciences",
+      "keywords": [
+        "quantitative",
+        "qualitative",
+        "psychology",
+        "research",
+        "methods"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Bioethics and Health",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": null,
+      "field": "Health Sciences",
+      "keywords": [
+        "bioethics",
+        "health"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Mental Health Promotion and Protection",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": null,
+      "field": "Health Sciences",
+      "keywords": [
+        "mental",
+        "health",
+        "promotion",
+        "protection"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "French Language Proficiency",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "french",
+        "language",
+        "proficiency"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Foundations for Health",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": null,
+      "field": "Health Sciences",
+      "keywords": [
+        "foundations",
+        "health"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Industrial Chemistry",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "School of Science and Technology",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "industrial",
+        "chemistry"
+      ],
+      "duration": null,
+      "description": "Certificate listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Public Administration and Management",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": null,
+      "field": "Business & Economics",
+      "keywords": [
+        "public",
+        "administration",
+        "management"
+      ],
+      "duration": null,
+      "description": "Diploma listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Education (Counselling)",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "education",
+        "counselling"
+      ],
+      "duration": null,
+      "description": "Diploma listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Education (Curriculum)",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "education",
+        "curriculum"
+      ],
+      "duration": null,
+      "description": "Diploma listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Education (Educational Technology)",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "education",
+        "educational",
+        "technology"
+      ],
+      "duration": null,
+      "description": "Diploma listed in the CBU Academic Calendar 2025-2026.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf"
+    },
+    {
+      "name": "Business Administration in Community Economic Development",
+      "level": "graduate",
+      "credentials": [
+        "MBA"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "MBA",
+        "community economic development",
+        "CED",
+        "leadership"
+      ],
+      "duration": "2 years",
+      "description": "48-credit MBA offered since 1997, focused on economic development, leadership, governance and management of change; delivered in Sydney and off-campus sites (e.g. Brandon, Edmonton).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/mba-in-community-economic-development/"
+    },
+    {
+      "name": "Artificial Intelligence and Business Analytics",
+      "level": "graduate",
+      "credentials": [
+        "Master"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "AI",
+        "business analytics",
+        "data science",
+        "machine learning"
+      ],
+      "duration": "16 months",
+      "description": "Master of Artificial Intelligence and Business Analytics, in person on campus, full-time or part-time.",
+      "experiential": [],
+      "options": [
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/master-of-artificial-intelligence-and-business-analytics/"
+    },
+    {
+      "name": "Digital Marketing",
+      "level": "graduate",
+      "credentials": [
+        "Master"
+      ],
+      "faculty": "Shannon School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "digital marketing",
+        "marketing analytics",
+        "AI marketing"
+      ],
+      "duration": "16 months",
+      "description": "Master of Digital Marketing focused on data-driven, AI-enabled marketing; open to recent graduates, professionals and career changers.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/master-of-digital-marketing/"
+    },
+    {
+      "name": "Healthcare Leadership and Innovation",
+      "level": "graduate",
+      "credentials": [
+        "Master"
+      ],
+      "faculty": null,
+      "field": "Health Sciences",
+      "keywords": [
+        "healthcare leadership",
+        "health administration",
+        "health management"
+      ],
+      "duration": "16 months (full-time)",
+      "description": "Master of Healthcare Leadership and Innovation, in person on campus, full-time or part-time.",
+      "experiential": [],
+      "options": [
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/master-of-healthcare-leadership-and-innovation/"
+    },
+    {
+      "name": "Education in Curriculum, Teaching, and Learning",
+      "level": "graduate",
+      "credentials": [
+        "MEd"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "MEd",
+        "curriculum",
+        "teaching",
+        "online"
+      ],
+      "duration": "2.5 years",
+      "description": "Fully online MEd in curriculum, teaching and learning.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": "Undergraduate degree with minimum 70% average in last 30 credits",
+      "url": "https://www.cbu.ca/academics/programs/master-of-education-in-curriculum-teaching-learning/"
+    },
+    {
+      "name": "Education in Holistic School Health and Well-Being",
+      "level": "graduate",
+      "credentials": [
+        "MEd"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "MEd",
+        "school health",
+        "well-being",
+        "online"
+      ],
+      "duration": "2.5 years",
+      "description": "Fully online MEd in holistic school health and well-being.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.cbu.ca/academics/programs/master-of-education-in-holistic-school-health-and-well-being/"
+    },
+    {
+      "name": "Education in Sustainability, Creativity and Innovation",
+      "level": "graduate",
+      "credentials": [
+        "MEd"
+      ],
+      "faculty": "School of Education and Health",
+      "field": "Education",
+      "keywords": [
+        "MEd",
+        "sustainability",
+        "creativity",
+        "innovation"
+      ],
+      "duration": null,
+      "description": "MEd listed in CBU's 2026/2027 Canadian Viewbook.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.cbu.ca/wp-content/uploads/2026/09/CBU-2026-Canadian-Viewbook.pdf"
+    }
+  ],
+  "sources": [
+    "https://www.cbu.ca/academics/programs/",
+    "https://www.cbu.ca/academics/program-types/graduate/",
+    "https://www.cbu.ca/graduate-studies/",
+    "https://www.cbu.ca/future-students/tuition-fees/graduate-tuition/",
+    "https://www.cbu.ca/current-students/student-finance-hub/tuition-and-fees/",
+    "https://www.cbu.ca/mba-sydney/",
+    "https://www.cbu.ca/wp-content/uploads/2026/03/CBU-Academic-Calendar-2025-2026.pdf",
+    "https://www.cbu.ca/wp-content/uploads/2026/09/CBU-2026-Canadian-Viewbook.pdf"
+  ],
+  "lastVerified": "2026-12"
+}

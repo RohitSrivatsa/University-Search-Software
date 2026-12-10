@@ -1,0 +1,201 @@
+{
+  "id": "kings",
+  "name": "University of King's College",
+  "shortName": "King's",
+  "city": "Halifax",
+  "lat": 44.6386,
+  "lng": -63.5917,
+  "campuses": ["Halifax"],
+  "founded": 1789,
+  "language": "English",
+  "enrolment": 1000,
+  "website": "https://ukings.ca",
+  "programsUrl": "https://ukings.ca/programs/",
+  "summary": "Founded in 1789, King's is a small liberal arts college in Halifax, generally cited as Canada's oldest chartered university. It is known for its Foundation Year Program and its School of Journalism, and since 1923 has shared a joint College of Arts & Science with Dalhousie University, so King's students earn joint King's/Dalhousie BA, BSc and BMus degrees.",
+  "highlights": [
+    "Founded 1789; generally cited as Canada's oldest chartered university",
+    "Foundation Year Program: an intensive first-year great-books course in history, philosophy and literature",
+    "School of Journalism offers the Bachelor of Journalism (Honours), a one-year BJ, a Master of Journalism and an MFA in Creative Nonfiction",
+    "Joint College of Arts & Science with Dalhousie since 1923, giving access to Dalhousie courses and degrees",
+    "Interdisciplinary honours programs in Contemporary Studies, Early Modern Studies and History of Science and Technology"
+  ],
+  "tuition": {
+    "year": "2026-27",
+    "domesticUndergrad": null,
+    "internationalUndergrad": 37992,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "International figure is the guaranteed tuition rate for the 2026 intake ($35,842 for 2025-26), fixed for up to five years, plus incidental fees and the international health plan; housing and meals extra. Domestic rates vary by program and province; see King's tuition estimates tool. NSISP graduates pay out-of-province domestic rates from September 2025.",
+    "url": "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-estimates/"
+  },
+  "admissions": {
+    "undergradMinimum": "High school graduation with English plus four other university-preparatory Grade 12 courses; minimum 65% in English, 60% in other subjects and 70% overall average (75% for Music). Early acceptance is more competitive (mid-70s and up).",
+    "gradMinimum": "Program-specific (see Master of Journalism and MFA admission pages); the one-year BJ requires a completed first degree.",
+    "englishRequirement": null,
+    "applicationDeadline": "For September 2027 entry: applications open October 1, 2026; early deadline February 15, 2027 (Canadian and international)",
+    "url": "https://ukings.ca/admissions/admission-requirements/"
+  },
+  "experiential": [
+    {
+      "type": "internship",
+      "name": "Journalism Internship",
+      "description": "All Bachelor of Journalism (Honours) and one-year BJ students complete a required, non-credit, four-week internship at an approved news media outlet; King's journalism students intern at newsrooms and publications across Canada.",
+      "url": "https://ukings.ca/bj"
+    },
+    {
+      "type": "internship",
+      "name": "King's Internships in Public and Applied Humanities",
+      "description": "Paid, full-time 12-week summer internships for undergraduates who have completed the Foundation Year Program and are returning to King's; the $7,500 stipend is shared equally by King's and the host employer. Funded by the Wesley M. Nicol Foundation through 2030.",
+      "url": "https://ukings.ca/programs/non-credit/public-humanities/"
+    },
+    {
+      "type": "exchange",
+      "name": "Exchange and Study Abroad (through Dalhousie)",
+      "description": "Through the joint arrangement with Dalhousie, King's students can access exchange and study abroad programs (King's cites over 98 exchange programs); on exchange students pay fees to their home university.",
+      "url": "https://ukings.ca/area-of-study/field-courses-study-abroad"
+    },
+    {
+      "type": "field-school",
+      "name": "Field Courses Abroad",
+      "description": "King's offers credit field courses abroad, such as an early modern art and literature course in Florence.",
+      "url": "https://ukings.ca/area-of-study/field-courses-study-abroad"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Foundation Year Program",
+      "level": "undergraduate",
+      "credentials": ["BA", "BSc", "BMus", "BJ (Honours)"],
+      "faculty": "University of King's College",
+      "field": "Interdisciplinary",
+      "keywords": ["FYP", "great books", "humanities", "philosophy", "western civilization", "first year"],
+      "duration": "1 year (first year of a degree)",
+      "description": "An intensive first-year course in history, philosophy and literature through the study of major books of the western tradition, equivalent to four full-year courses (an abridged three-course version exists for Science students). It counts toward King's/Dalhousie BA, BSc and BMus degrees and the BJ (Honours) and does not add time to a degree.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://ukings.ca/fyp"
+    },
+    {
+      "name": "Journalism",
+      "level": "undergraduate",
+      "credentials": ["BJ (Honours)", "BJ"],
+      "faculty": "School of Journalism",
+      "field": "Arts & Humanities",
+      "keywords": ["journalism", "reporting", "media", "news", "broadcast", "writing"],
+      "duration": "4 years (BJ Honours); 1 year (BJ, for students with a prior degree)",
+      "description": "The four-year Bachelor of Journalism (Honours) combines journalism skills from first year with the Foundation Year Program; the one-year Bachelor of Journalism is an intensive program for students who already hold a first degree. Both include a required internship at a media outlet.",
+      "experiential": ["internship"],
+      "options": ["Honours"],
+      "admission": "BJ (one-year) requires a completed undergraduate degree; see graduate & advanced admissions",
+      "url": "https://ukings.ca/bj"
+    },
+    {
+      "name": "Journalism",
+      "level": "graduate",
+      "credentials": ["MJ"],
+      "faculty": "School of Journalism",
+      "field": "Arts & Humanities",
+      "keywords": ["master of journalism", "investigative journalism", "media", "graduate journalism", "law and journalism"],
+      "duration": null,
+      "description": "Graduate journalism degree offered by King's School of Journalism. In 2026 King's and Dalhousie relaunched a combined journalism-law program letting students pursue a law degree and the graduate journalism degree at the same time.",
+      "experiential": [],
+      "options": ["Joint"],
+      "admission": null,
+      "url": "https://ukings.ca/?p=83075"
+    },
+    {
+      "name": "Creative Nonfiction",
+      "level": "graduate",
+      "credentials": ["MFA"],
+      "faculty": "School of Journalism",
+      "field": "Arts & Humanities",
+      "keywords": ["MFA", "creative writing", "nonfiction", "memoir", "book writing", "publishing"],
+      "duration": "2 years",
+      "description": "A two-year limited-residency MFA in which students develop a book-length nonfiction project; each cohort begins in June with a nine-day in-person residency in Halifax.",
+      "experiential": [],
+      "options": ["Online", "Part-time"],
+      "admission": null,
+      "url": "https://ukings.ca/?p=83087"
+    },
+    {
+      "name": "Contemporary Studies",
+      "level": "undergraduate",
+      "credentials": ["BA Combined Honours", "BSc Combined Honours", "Minor"],
+      "faculty": "College of Arts & Science (King's/Dalhousie)",
+      "field": "Interdisciplinary",
+      "keywords": ["contemporary studies", "CSP", "critical theory", "modern philosophy", "culture", "politics"],
+      "duration": "4 years",
+      "description": "Interdisciplinary King's program, offered jointly with Dalhousie, examining modern and contemporary thought and culture. Taken as combined honours with a second honours subject or as a minor in a BA or BSc.",
+      "experiential": [],
+      "options": ["Honours", "Minor", "Joint"],
+      "admission": null,
+      "url": "https://ukings.ca/area-of-study/contemporary-studies"
+    },
+    {
+      "name": "Early Modern Studies",
+      "level": "undergraduate",
+      "credentials": ["BA Combined Honours", "BSc Combined Honours", "Minor"],
+      "faculty": "College of Arts & Science (King's/Dalhousie)",
+      "field": "Interdisciplinary",
+      "keywords": ["early modern", "Renaissance", "Reformation", "Enlightenment", "history", "art history"],
+      "duration": "4 years",
+      "description": "Interdisciplinary study of European and global culture from roughly the Renaissance to the Enlightenment. Taken as combined honours (with a science subject as primary for BSc) or as a minor in any BA or BSc.",
+      "experiential": ["field-school"],
+      "options": ["Honours", "Minor", "Joint"],
+      "admission": null,
+      "url": "https://ukings.ca/?p=2912"
+    },
+    {
+      "name": "History of Science and Technology",
+      "level": "undergraduate",
+      "credentials": ["BA Combined Honours", "BSc Combined Honours", "BJ Combined Honours", "Minor"],
+      "faculty": "College of Arts & Science (King's/Dalhousie)",
+      "field": "Interdisciplinary",
+      "keywords": ["HOST", "history of science", "technology and society", "philosophy of science", "medicine history"],
+      "duration": "4 years",
+      "description": "Joint King's/Dalhousie program on the historical development of science, technology and medicine, with core courses HSTC 2001, 3001, 4001 and 4600. Available as combined honours (with an honours thesis) in the BA, BSc or Bachelor of Journalism, or as a minor.",
+      "experiential": ["research"],
+      "options": ["Honours", "Minor", "Joint", "Thesis"],
+      "admission": null,
+      "url": "https://ukings.ca/area-of-study/kings-honours-programs/"
+    },
+    {
+      "name": "Arts, Science and Music (joint King's/Dalhousie degrees)",
+      "level": "undergraduate",
+      "credentials": ["BA", "BSc", "BMus"],
+      "faculty": "College of Arts & Science (King's/Dalhousie)",
+      "field": "Interdisciplinary",
+      "keywords": ["arts", "science", "music", "Dalhousie", "liberal arts", "joint degree"],
+      "duration": "3-4 years",
+      "description": "King's students register at King's and take Dalhousie courses in the joint Faculties of Arts and Social Sciences and Science, choosing from Dalhousie's majors; joint King's/Dalhousie degrees are conferred, typically when a King's combined honours program is completed. King's cites more than 2,500 courses and 60+ degree options.",
+      "experiential": ["exchange"],
+      "options": ["Major", "Honours", "Minor", "Joint"],
+      "admission": "English plus four other university-preparatory courses, 70% average; Music requires 75% overall",
+      "url": "https://academiccalendar.ukings.ca/20262027calendar/chapter/degrees-in-arts-science/"
+    }
+  ],
+  "sources": [
+    "https://ukings.ca/programs/",
+    "https://ukings.ca/fyp",
+    "https://ukings.ca/bj",
+    "https://ukings.ca/?p=83075",
+    "https://ukings.ca/?p=83087",
+    "https://ukings.ca/area-of-study/contemporary-studies",
+    "https://ukings.ca/?p=2912",
+    "https://ukings.ca/area-of-study/kings-honours-programs/",
+    "https://ukings.ca/area-of-study/field-courses-study-abroad",
+    "https://ukings.ca/programs/non-credit/public-humanities/",
+    "https://ukings.ca/admissions/admission-requirements/",
+    "https://ukings.ca/admissions/important-dates-deadlines/",
+    "https://ukings.ca/admissions/finances/tuition-living-expenses/tuition-estimates/",
+    "https://ukings.ca/wp-content/uploads/2026/04/A4_Kings_2026_2027_Tuition_and_Fees_WEBSITE.pdf",
+    "https://academiccalendar.ukings.ca/20262027calendar/chapter/general-admission-requirements-ii/",
+    "https://academiccalendar.ukings.ca/20262027calendar/chapter/foundation-year-program/",
+    "https://academiccalendar.ukings.ca/20262027calendar/chapter/degrees-in-arts-science/",
+    "https://academiccalendar.ukings.ca/20262027calendar/part/the-history-of-kings/",
+    "https://www.dal.ca/news/2026/04/17/law-journalism-dalhousie-kings.html",
+    "https://atlanticuniversities.ca/university/university-of-kings-college"
+  ],
+  "lastVerified": "2026-12"
+}

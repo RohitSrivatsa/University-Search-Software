@@ -1,0 +1,169 @@
+{
+  "id": "ast",
+  "name": "Atlantic School of Theology",
+  "shortName": "AST",
+  "city": "Halifax",
+  "lat": 44.6262,
+  "lng": -63.5785,
+  "campuses": ["Halifax"],
+  "founded": 1971,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www.astheology.ns.ca",
+  "programsUrl": "https://www.astheology.ns.ca/programsadmissions/",
+  "summary": "AST is a small ecumenical, tri-denominational graduate school of theology on Francklyn Street in Halifax, founded in 1971 by Anglican, Roman Catholic and United Church partners and chartered in 1974. It prepares students for ministry, chaplaincy and theological scholarship, and has been affiliated with Saint Mary's University since 2002.",
+  "highlights": [
+    "Ecumenical school founded in 1971 by Anglican, Roman Catholic and United Church partners",
+    "Master of Divinity offered on campus or in a Summer Distance 'in ministry' format",
+    "Joint Master of Arts (Theology and Religious Studies) with Saint Mary's University",
+    "Bachelor of Theology for students without a prior degree",
+    "Supervised field education placements built into the MDiv"
+  ],
+  "tuition": {
+    "year": "2026-27",
+    "domesticUndergrad": 8970,
+    "internationalUndergrad": 18990,
+    "domesticGrad": 8970,
+    "internationalGrad": 18990,
+    "note": "AST charges per course: $897 per one-credit course (BTh students from Nova Scotia $830) and $1,899 per credit for international students. Annual figures assume a full-time load of 10 courses. Extra: $25 per credit miscellaneous fee, $100 per term student information systems fee, $86 application fee (2025-26 figures).",
+    "url": "https://www.astheology.ns.ca/programsadmissions/tuitionadministrativefees/"
+  },
+  "admissions": {
+    "undergradMinimum": "Bachelor of Theology: high school diploma or equivalent including English 12, with a minimum B (70%) average",
+    "gradMinimum": "MDiv, Graduate Certificate and MA: a bachelor's degree or its educational equivalent; applicants without a degree may demonstrate equivalence through a Prior Learning Portfolio. MDiv applications require three letters of reference.",
+    "englishRequirement": null,
+    "applicationDeadline": "MDiv (campus): May 1 for September admission; MDiv (Summer Distance): March 15 for summer term admission",
+    "url": "https://www.astheology.ns.ca/programsadmissions/apply/"
+  },
+  "experiential": [
+    {
+      "type": "practicum",
+      "name": "Supervised Field Education (Contextual Education)",
+      "description": "Campus MDiv students complete supervised field education placements in ministry settings during the first two years of the program, coordinated by AST's Contextual Education office.",
+      "url": "https://www.astheology.ns.ca/programsadmissions/graduatestudies/master-divinity.html"
+    },
+    {
+      "type": "internship",
+      "name": "Summer Distance MDiv In-Ministry Placement",
+      "description": "Summer Distance MDiv students serve in an approved local ministry setting for at least two years (8 months per year), with supervised ministry practicum courses; some denominations require longer or at least a half-time pastoral appointment.",
+      "url": "https://www.astheology.ns.ca/webfiles/2025-26ASTSummerDistanceMDivHandbook.pdf"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Divinity",
+      "level": "graduate",
+      "credentials": ["MDiv"],
+      "faculty": "Atlantic School of Theology",
+      "field": "Theology & Religious Studies",
+      "keywords": ["ministry", "ordination", "priesthood", "chaplaincy", "pastoral", "seminary"],
+      "duration": "3 years full-time (campus); about 5 years (Summer Distance); up to 7 years part-time",
+      "description": "A 30-course (90 credit hour) professional degree preparing students for ministry, priesthood or chaplaincy, with supervised field education. Offered on campus or as a Summer Distance 'in ministry' format combining summer terms in Halifax with a local ministry placement.",
+      "experiential": ["practicum", "internship"],
+      "options": ["Part-time", "Online"],
+      "admission": "Bachelor's degree or equivalent (Prior Learning Portfolio route available); three letters of reference",
+      "url": "https://www.astheology.ns.ca/programsadmissions/graduatestudies/master-divinity.html"
+    },
+    {
+      "name": "Theology and Religious Studies",
+      "level": "graduate",
+      "credentials": ["MA"],
+      "faculty": "Atlantic School of Theology with Saint Mary's University",
+      "field": "Theology & Religious Studies",
+      "keywords": ["theology", "religious studies", "religion", "thesis", "Saint Mary's", "SMU"],
+      "duration": "3 terms full-time (with a theology background); longer for first-degree students",
+      "description": "Joint MA offered with Saint Mary's University in a thesis stream (preparing for doctoral study, with a modern-language reading requirement) or a course-only stream. Students with a theology degree or MDiv complete 6 course credits plus a thesis; others complete 16 course credits plus thesis.",
+      "experiential": ["research"],
+      "options": ["Thesis", "Course-based", "Joint"],
+      "admission": "Bachelor's degree; reduced course requirement for applicants with a theology-related bachelor's or MDiv",
+      "url": "https://www.astheology.ns.ca/programsadmissions/graduatestudies/ma-theology-religion.html"
+    },
+    {
+      "name": "Theological Studies",
+      "level": "certificate",
+      "credentials": ["Graduate Certificate"],
+      "faculty": "Atlantic School of Theology",
+      "field": "Theology & Religious Studies",
+      "keywords": ["graduate certificate", "theology", "lay ministry", "Bible", "theological studies"],
+      "duration": "10 courses",
+      "description": "A 10-credit graduate certificate in theological studies for degree holders seeking graduate-level theological education without a full master's degree.",
+      "experiential": [],
+      "options": ["Part-time"],
+      "admission": "Bachelor's degree or equivalent",
+      "url": "https://www.astheology.ns.ca/programsadmissions/"
+    },
+    {
+      "name": "Theology",
+      "level": "undergraduate",
+      "credentials": ["BTh"],
+      "faculty": "Atlantic School of Theology",
+      "field": "Theology & Religious Studies",
+      "keywords": ["bachelor of theology", "lay leadership", "ministry", "Christian studies", "non-profit"],
+      "duration": "30 courses (90 credit hours)",
+      "description": "A 30-course degree (25 at AST, 5 elsewhere by letter of permission) providing a foundation for lay and ordained leadership, with a General track and a Specialized track for those serving faith communities, social service agencies and non-profits.",
+      "experiential": [],
+      "options": ["Concentration", "Part-time"],
+      "admission": "High school diploma or equivalent including English 12, minimum B (70%) average",
+      "url": "https://www.astheology.ns.ca/programsadmissions/undergraduatestudies/bacheloroftheology/"
+    },
+    {
+      "name": "Theological Studies",
+      "level": "diploma",
+      "credentials": ["Diploma"],
+      "faculty": "Atlantic School of Theology",
+      "field": "Theology & Religious Studies",
+      "keywords": ["diploma", "online theology", "adult education", "lay education"],
+      "duration": null,
+      "description": "Non-degree Diploma in Theological Studies offered fully online. AST diploma programs do not qualify for a Canadian study permit.",
+      "experiential": [],
+      "options": ["Online", "Part-time"],
+      "admission": null,
+      "url": "https://www.astheology.ns.ca/about/usstudents"
+    },
+    {
+      "name": "New Evangelization",
+      "level": "diploma",
+      "credentials": ["Diploma"],
+      "faculty": "Atlantic School of Theology",
+      "field": "Theology & Religious Studies",
+      "keywords": ["evangelization", "Catholic", "faith formation", "diploma", "lay ministry"],
+      "duration": null,
+      "description": "Non-degree Diploma in the New Evangelization, one of AST's three adult-education diploma programs.",
+      "experiential": [],
+      "options": ["Part-time"],
+      "admission": null,
+      "url": "https://www.astheology.ns.ca/about/usstudents"
+    },
+    {
+      "name": "Missional Leadership",
+      "level": "diploma",
+      "credentials": ["Diploma"],
+      "faculty": "Atlantic School of Theology",
+      "field": "Theology & Religious Studies",
+      "keywords": ["missional leadership", "church leadership", "congregational ministry", "diploma"],
+      "duration": null,
+      "description": "Non-degree Diploma in Missional Leadership, offered online and on campus.",
+      "experiential": [],
+      "options": ["Online", "Part-time"],
+      "admission": null,
+      "url": "https://www.astheology.ns.ca/about/usstudents"
+    }
+  ],
+  "sources": [
+    "https://www.astheology.ns.ca/programsadmissions/",
+    "https://www.astheology.ns.ca/programsadmissions/graduatestudies/master-divinity.html",
+    "https://www.astheology.ns.ca/programsadmissions/graduatestudies/master-divinity-distance.html",
+    "https://www.astheology.ns.ca/programsadmissions/graduatestudies/ma-theology-religion.html",
+    "https://www.astheology.ns.ca/programsadmissions/undergraduatestudies/bacheloroftheology/",
+    "https://www.astheology.ns.ca/programsadmissions/apply/",
+    "https://www.astheology.ns.ca/programsadmissions/tuitionadministrativefees/",
+    "https://www.astheology.ns.ca/students/tuition.html",
+    "https://www.astheology.ns.ca/about/usstudents",
+    "https://astheology.ns.ca/students/international-students.html",
+    "https://www.astheology.ns.ca/home/about/ast-facts.html",
+    "https://www.astheology.ns.ca/webfiles/AST_20251.pdf",
+    "https://www.astheology.ns.ca/webfiles/2025-26ASTSummerDistanceMDivHandbook.pdf",
+    "https://smu.ca/academics/m-a-theology.html"
+  ],
+  "lastVerified": "2026-12"
+}

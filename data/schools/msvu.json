@@ -1,0 +1,1327 @@
+{
+  "id": "msvu",
+  "name": "Mount Saint Vincent University",
+  "shortName": "MSVU",
+  "city": "Halifax",
+  "lat": 44.6735,
+  "lng": -63.6125,
+  "campuses": [
+    "Halifax"
+  ],
+  "founded": 1873,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www.msvu.ca",
+  "programsUrl": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/",
+  "summary": "Mount Saint Vincent University is a small, primarily undergraduate university on the Bedford Basin in Halifax, founded by the Sisters of Charity. It is known for professional programs in education, public relations, applied human nutrition, child and youth study and tourism, and for extensive online and part-time study.",
+  "highlights": [
+    "Only university-level Child & Youth Study program in Atlantic Canada",
+    "BTHM accredited by Tourism HR Canada as a SMART+ program",
+    "Dietetics stream accredited by EQual (Accreditation Canada)",
+    "14-month and 20-month Bachelor of Education options",
+    "Many programs offered online, including the MPR/MA Communication and several MEd specializations",
+    "MA in Women and Gender Studies offered jointly with Saint Mary's University"
+  ],
+  "tuition": {
+    "year": "2026-27",
+    "domesticUndergrad": null,
+    "internationalUndergrad": null,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "Not verified in this research pass; see MSVU tuition and fees pages.",
+    "url": null
+  },
+  "admissions": {
+    "undergradMinimum": null,
+    "gradMinimum": null,
+    "englishRequirement": null,
+    "applicationDeadline": "BEd: December 7, 2026 for 2027 intake (14- and 20-month); other deadlines not verified",
+    "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/admissions/"
+  },
+  "experiential": [
+    {
+      "type": "coop",
+      "name": "Co-operative Education",
+      "description": "Co-op is available in Business Administration (23-unit degree) and is required in Tourism and Hospitality Management (three co-op terms, or two work-experience terms).",
+      "url": "https://www.msvu.ca/academics/co-operative-education-at-the-mount/co-op-and-internship-programs/business-administration-co-op-program/"
+    },
+    {
+      "type": "exchange",
+      "name": "Outgoing Exchange",
+      "description": "Students can study at partner universities abroad; the BBA International Option includes a term at a partner university outside Canada.",
+      "url": "https://www.msvu.ca/international/student-mobility/outgoing-exchange/"
+    },
+    {
+      "type": "practicum",
+      "name": "Child and Youth Study Practicum",
+      "description": "Child and Youth Study students complete four supervised practicum placements.",
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/child-and-youth-study/practicum"
+    },
+    {
+      "type": "practicum",
+      "name": "Bachelor of Education Practicum",
+      "description": "BEd students complete up to 24 weeks of classroom placements.",
+      "url": "https://www.msvu.ca/academics/faculty-of-education/bachelor-of-education-elementary-secondary/"
+    },
+    {
+      "type": "internship",
+      "name": "Dietetics Internship Education Program",
+      "description": "Competitive internship route within the BSc Applied Human Nutrition leading toward registered dietitian eligibility; a Food and Nutrition Practicum is an alternative.",
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bsc-applied-human-nutrition/"
+    },
+    {
+      "type": "internship",
+      "name": "Arts Internships",
+      "description": "The English department highlights a BA internship option and Public Policy Studies includes an internship component.",
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/public-policy-studies/"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Aging (Gerontology)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "gerontology",
+        "aging",
+        "older adults",
+        "seniors"
+      ],
+      "duration": "4 years",
+      "description": "Study of aging and later life; offered as a major, honours, combined major, concentration and minor (formerly Gerontology).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/gerontology/"
+    },
+    {
+      "name": "Family Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "family studies",
+        "families",
+        "human development",
+        "relationships"
+      ],
+      "duration": "4 years",
+      "description": "Study of families and family relationships; offered as a major, honours, combined major, concentration and minor (formerly Family Studies).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/family-studies/"
+    },
+    {
+      "name": "Canadian Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "Canada",
+        "Canadian history",
+        "Canadian politics"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary study of Canada; offered as a BA major, combined major and concentration.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/canadian-studies/program-requirements"
+    },
+    {
+      "name": "Communication",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "communication studies",
+        "media",
+        "culture",
+        "journalism"
+      ],
+      "duration": "4 years",
+      "description": "BA major analyzing communication in social, cultural and political environments.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/ba-program-options/"
+    },
+    {
+      "name": "Cultural Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "culture",
+        "media studies",
+        "popular culture",
+        "society"
+      ],
+      "duration": "4 years",
+      "description": "Four-year BA exploring how culture shapes and is shaped by society.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/cultural-studies/"
+    },
+    {
+      "name": "Economics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Business & Economics",
+      "keywords": [
+        "economics",
+        "econ",
+        "policy",
+        "markets"
+      ],
+      "duration": "4 years",
+      "description": "Study of decision-making under scarcity with applications to business, policy and the environment; major, combined major and minor (also a BBA concentration).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Minor",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/economics/"
+    },
+    {
+      "name": "English",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "literature",
+        "writing",
+        "English literature",
+        "creative writing"
+      ],
+      "duration": "4 years",
+      "description": "Literature and writing program offered as major, honours, combined major, concentration and minor; the department notes a BA internship option.",
+      "experiential": [
+        "internship"
+      ],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/english/"
+    },
+    {
+      "name": "French",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "French",
+        "francais",
+        "language",
+        "bilingual"
+      ],
+      "duration": "4 years",
+      "description": "French major, honours, combined major, minor or concentration in the Modern Languages department; majors with a 3.2 GPA are guaranteed BEd entry (if other requirements are met).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/modern-languages-chinese-french-and-spanish/program-requirements-french/"
+    },
+    {
+      "name": "Spanish",
+      "level": "undergraduate",
+      "credentials": [
+        "Concentration"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Spanish",
+        "espanol",
+        "language",
+        "Hispanic culture"
+      ],
+      "duration": null,
+      "description": "Practical Spanish courses (SPAN 1101 to 3302) developing oral and written skills; listed as a BA General Studies concentration.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/modern-languages-chinese-french-and-spanish/courses-in-spanish/"
+    },
+    {
+      "name": "Modern Languages (Chinese, Mi'kmaw)",
+      "level": "undergraduate",
+      "credentials": [],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Chinese",
+        "Mandarin",
+        "Mi'kmaw",
+        "languages"
+      ],
+      "duration": null,
+      "description": "The Modern Languages department also offers practical courses in Chinese (Mandarin) and Mi'kmaw; credential status not confirmed.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/modern-languages-chinese-french-and-spanish/"
+    },
+    {
+      "name": "History",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "Canadian history",
+        "world history",
+        "past"
+      ],
+      "duration": "4 years",
+      "description": "Major (8 units of HIST), combined major, honours, concentration (4 units) and minor (3 units).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/history/"
+    },
+    {
+      "name": "Mathematics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "mathematics",
+        "calculus",
+        "statistics"
+      ],
+      "duration": "4 years",
+      "description": "Mathematics is offered as a BA major and BSc major/concentration.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-science-bsc/bsc-program-options/"
+    },
+    {
+      "name": "Philosophy",
+      "level": "undergraduate",
+      "credentials": [
+        "Concentration",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "philosophy",
+        "ethics",
+        "logic",
+        "critical thinking"
+      ],
+      "duration": null,
+      "description": "Offered by the Philosophy/Religious Studies department as a concentration and minor.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/philosophy/"
+    },
+    {
+      "name": "Political Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "political science",
+        "politics",
+        "government",
+        "international affairs"
+      ],
+      "duration": "4 years",
+      "description": "Emphasizes Canadian and regional politics, women and politics, public policy, political philosophy and international affairs; major, combined major and concentration.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/political-studies/"
+    },
+    {
+      "name": "Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "BSc",
+        "BSc Honours"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "psychology",
+        "mental health",
+        "behaviour",
+        "neuroscience"
+      ],
+      "duration": "4 years",
+      "description": "Psychology is offered in both the BA and BSc as major, honours, combined major and concentration.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-science-bsc/psychology/program-requirements/"
+    },
+    {
+      "name": "Public Policy Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "public policy",
+        "government",
+        "public administration",
+        "policy analysis"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary program in political studies and economics focused on Canadian public policy and global issues, with optional specializations and an internship component.",
+      "experiential": [
+        "internship"
+      ],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": "Grade 11 and 12 academic or advanced mathematics",
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/public-policy-studies/"
+    },
+    {
+      "name": "Religious Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Concentration",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "religion",
+        "world religions",
+        "theology",
+        "spirituality"
+      ],
+      "duration": null,
+      "description": "Offered by the Philosophy/Religious Studies department as a concentration and minor.",
+      "experiential": [],
+      "options": [
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/religious-studies/courses/"
+    },
+    {
+      "name": "Sociology/Anthropology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "anthropology",
+        "social issues",
+        "globalization"
+      ],
+      "duration": "4 years",
+      "description": "Cross-cultural, comparative study of social issues with strengths in gender, globalization and the life course.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/sociology-anthropology/"
+    },
+    {
+      "name": "Women's Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "women and gender studies",
+        "gender studies",
+        "feminism",
+        "queer studies"
+      ],
+      "duration": "4 years",
+      "description": "Places women's experiences at the centre of inquiry, examining gender, race, class, sexuality and ability; also offers a Queer Studies minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-arts-ba/womens-studies/"
+    },
+    {
+      "name": "General Studies (Arts)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "liberal arts",
+        "general BA",
+        "undeclared",
+        "arts"
+      ],
+      "duration": "3-4 years",
+      "description": "BA General Studies with one or more concentrations (e.g. Philosophy, Religious Studies, Spanish).",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "biology",
+        "life sciences",
+        "pre-med",
+        "ecology"
+      ],
+      "duration": "4 years",
+      "description": "BSc major, honours and General Studies concentration in Biology.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-science-bsc/bsc-program-options/"
+    },
+    {
+      "name": "Chemistry",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "chemistry",
+        "biochemistry",
+        "lab science"
+      ],
+      "duration": "4 years",
+      "description": "BSc major and General Studies concentration in Chemistry.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Joint",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-science-bsc/bsc-program-options/"
+    },
+    {
+      "name": "Applied Statistics",
+      "level": "undergraduate",
+      "credentials": [
+        "Concentration"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "statistics",
+        "data analysis",
+        "data science"
+      ],
+      "duration": null,
+      "description": "Listed as a BSc General Studies concentration.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "General Studies (Science)",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "general science",
+        "BSc",
+        "science"
+      ],
+      "duration": "3-4 years",
+      "description": "BSc General Studies with concentrations such as Applied Statistics, Biology, Chemistry, Mathematics or Psychology.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/bachelor-of-science-bsc/bsc-program-options/"
+    },
+    {
+      "name": "Science Communication",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "science communication",
+        "science journalism",
+        "outreach"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Science Communication); admission suspended for 2026-2027, also offered as a minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "Applied Human Nutrition",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Health Sciences",
+      "keywords": [
+        "nutrition",
+        "dietetics",
+        "dietitian",
+        "food"
+      ],
+      "duration": "4 years",
+      "description": "BSc (Applied Human Nutrition) with Nutrition and Dietetics streams; the EQual-accredited dietetics route leads to a competitive Internship Education Program or Food and Nutrition Practicum.",
+      "experiential": [
+        "internship",
+        "practicum"
+      ],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Grade 12 Chemistry, one other science (Biology preferred), Grade 11 and 12 academic math (2022-23 calendar); enrolment limited",
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bsc-applied-human-nutrition/"
+    },
+    {
+      "name": "Business Administration",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA",
+        "Diploma",
+        "Certificate"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "business",
+        "BBA",
+        "accounting",
+        "marketing",
+        "management",
+        "finance",
+        "HR"
+      ],
+      "duration": "4 years",
+      "description": "BBA covering accounting, finance, management, marketing and strategic HR; general degree or major/concentration, optional co-op (23 units) and International Option with a term abroad.",
+      "experiential": [
+        "coop",
+        "exchange"
+      ],
+      "options": [
+        "Major",
+        "Concentration",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/bachelor-of-business-administration/"
+    },
+    {
+      "name": "Public Relations",
+      "level": "undergraduate",
+      "credentials": [
+        "BPR"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "public relations",
+        "PR",
+        "communications",
+        "marketing communications"
+      ],
+      "duration": "4 years",
+      "description": "Four-year BPR with hands-on work-integrated learning in every required course; a work-experience stream suits transfer, distance and part-time students.",
+      "experiential": [],
+      "options": [
+        "Online",
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/department-of-communication-studies/bachelor-of-public-relations/"
+    },
+    {
+      "name": "Tourism and Hospitality Management",
+      "level": "undergraduate",
+      "credentials": [
+        "BTHM",
+        "BTHM Honours",
+        "Diploma",
+        "Certificate"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "tourism",
+        "hospitality",
+        "hotel management",
+        "events"
+      ],
+      "duration": "4 years",
+      "description": "Tourism HR Canada SMART+ accredited degree: 20 units plus three co-op terms (or two work-experience terms); available on campus and online.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Honours",
+        "Online",
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/tourism-and-hospitality-management/"
+    },
+    {
+      "name": "Child and Youth Study",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Social Sciences",
+      "keywords": [
+        "child and youth care",
+        "early childhood education",
+        "ECE",
+        "early intervention"
+      ],
+      "duration": "4 years",
+      "description": "Atlantic Canada's only university-level Child & Youth Study program (22 units), with four supervised practicum placements and an Early Childhood Education concentration.",
+      "experiential": [
+        "practicum"
+      ],
+      "options": [
+        "Major",
+        "Honours",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/professional-studies-at-the-mount/child-and-youth-study/"
+    },
+    {
+      "name": "Education",
+      "level": "undergraduate",
+      "credentials": [
+        "BEd"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "teaching",
+        "teacher",
+        "BEd",
+        "elementary",
+        "secondary"
+      ],
+      "duration": "14 or 20 months",
+      "description": "Elementary and secondary BEd (10 units) in a 14-month (May start) or 20-month (September start) format, with up to 24 weeks of classroom practicum.",
+      "experiential": [
+        "practicum"
+      ],
+      "options": [],
+      "admission": "Bachelor's degree; minimum 3.0 GPA in last 10 units normally expected; stream-specific prerequisites. Deadline Dec 7, 2026 for 2027 intake",
+      "url": "https://www.msvu.ca/academics/faculty-of-education/bachelor-of-education-elementary-secondary/"
+    },
+    {
+      "name": "Accounting",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "accounting",
+        "bookkeeping",
+        "CPA"
+      ],
+      "duration": null,
+      "description": "Undergraduate certificate in Accounting.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "Marketing",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "marketing",
+        "advertising",
+        "sales"
+      ],
+      "duration": null,
+      "description": "Undergraduate certificate in Marketing.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "Proficiency in French",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "French",
+        "bilingual",
+        "language certificate"
+      ],
+      "duration": null,
+      "description": "Certificate of Proficiency in French.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "Nonprofit Leadership",
+      "level": "diploma",
+      "credentials": [
+        "Diploma"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "nonprofit",
+        "charity",
+        "leadership",
+        "community organizations"
+      ],
+      "duration": null,
+      "description": "Undergraduate diploma in Nonprofit Leadership.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/"
+    },
+    {
+      "name": "Aging and Family Science",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "Master of Aging and Family Science"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Social Sciences",
+      "keywords": [
+        "gerontology",
+        "family studies",
+        "aging",
+        "families"
+      ],
+      "duration": null,
+      "description": "Thesis (MA) and professional master's in Aging and Family Science (formerly Family Studies and Gerontology).",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/wp-content/uploads/2014/08/RO-2025-2026-Graduate-Academic-Calendar-Feb-27-2026.pdf"
+    },
+    {
+      "name": "Applied Human Nutrition",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "MAHN"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Health Sciences",
+      "keywords": [
+        "nutrition",
+        "dietetics",
+        "dietitian",
+        "food security"
+      ],
+      "duration": null,
+      "description": "MSc (Applied Human Nutrition) and Master of Applied Human Nutrition.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/wp-content/uploads/2014/08/RO-2025-2026-Graduate-Academic-Calendar-Feb-27-2026.pdf"
+    },
+    {
+      "name": "Child and Youth Study",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "Master of Child and Youth Study"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Social Sciences",
+      "keywords": [
+        "child and youth care",
+        "early childhood",
+        "youth work"
+      ],
+      "duration": null,
+      "description": "MA and Master of Child and Youth Study.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/wp-content/uploads/2014/08/RO-2025-2026-Graduate-Academic-Calendar-Feb-27-2026.pdf"
+    },
+    {
+      "name": "Communication and Public Relations",
+      "level": "graduate",
+      "credentials": [
+        "MPR",
+        "MA"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "public relations",
+        "communication",
+        "PR",
+        "MPR"
+      ],
+      "duration": null,
+      "description": "Master of Public Relations and MA (Communication), offered online.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/online-learning/online-program-offerings/"
+    },
+    {
+      "name": "Education",
+      "level": "graduate",
+      "credentials": [
+        "MEd",
+        "MA"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "MEd",
+        "teacher education",
+        "curriculum",
+        "graduate education"
+      ],
+      "duration": null,
+      "description": "MEd and MA (Education) with specializations including Curriculum Studies, Educational Psychology, Literacy Education, Elementary and Middle School Education and a TESOL concentration; several offered online or in cohorts.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Online",
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/"
+    },
+    {
+      "name": "Educational Psychology",
+      "level": "graduate",
+      "credentials": [
+        "MEd",
+        "MA"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "educational psychology",
+        "inclusive education",
+        "blind and visually impaired",
+        "deaf and hard of hearing"
+      ],
+      "duration": null,
+      "description": "MEd/MA specialization; online streams for educators of learners who are blind or visually impaired and deaf or hard of hearing.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/online-learning/online-program-offerings/"
+    },
+    {
+      "name": "Literacy Education",
+      "level": "graduate",
+      "credentials": [
+        "MEd",
+        "MA"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "literacy",
+        "reading",
+        "language arts"
+      ],
+      "duration": null,
+      "description": "MEd/MA specialization in Literacy Education, offered online.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/online-learning/online-program-offerings/"
+    },
+    {
+      "name": "Elementary and Middle School Education",
+      "level": "graduate",
+      "credentials": [
+        "MEd",
+        "MA"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "elementary",
+        "middle school",
+        "teaching"
+      ],
+      "duration": null,
+      "description": "MEd/MA specialization, offered online.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/online-learning/online-program-offerings/"
+    },
+    {
+      "name": "Curriculum Studies",
+      "level": "graduate",
+      "credentials": [
+        "MEd",
+        "MA"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "curriculum",
+        "teaching",
+        "pedagogy"
+      ],
+      "duration": null,
+      "description": "MEd/MA specialization in Curriculum Studies.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/"
+    },
+    {
+      "name": "TESOL",
+      "level": "graduate",
+      "credentials": [
+        "MEd"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "TESOL",
+        "ESL",
+        "teaching English",
+        "second language"
+      ],
+      "duration": null,
+      "description": "Teaching English to Speakers of Other Languages concentration within graduate education.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/"
+    },
+    {
+      "name": "School Psychology",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "school psychology",
+        "psychologist",
+        "assessment"
+      ],
+      "duration": null,
+      "description": "MA in School Psychology.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/"
+    },
+    {
+      "name": "Educational Studies",
+      "level": "graduate",
+      "credentials": [
+        "PhD"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "PhD",
+        "doctorate",
+        "education research"
+      ],
+      "duration": null,
+      "description": "PhD in Educational Studies.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/"
+    },
+    {
+      "name": "Women and Gender Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "gender studies",
+        "feminism",
+        "women's studies"
+      ],
+      "duration": null,
+      "description": "MA in Women and Gender Studies awarded jointly with Saint Mary's University.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/graduate-studies-at-the-mount/women-and-gender-studies/program-requirements/"
+    },
+    {
+      "name": "Research Master of Arts",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts and Science",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "research master",
+        "interdisciplinary MA",
+        "thesis"
+      ],
+      "duration": null,
+      "description": "Research-based Master of Arts; listed among MSVU online offerings.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.msvu.ca/academics/online-learning/online-program-offerings/"
+    }
+  ],
+  "sources": [
+    "https://www.msvu.ca/academics/university-academic-calendars/undergraduate-academic-calendar/undergraduate-programs/",
+    "https://www.msvu.ca/academics/bachelor-of-arts-ba/ba-program-options/",
+    "https://www.msvu.ca/academics/bachelor-of-science-bsc/bsc-program-options/",
+    "https://www.msvu.ca/wp-content/uploads/2014/08/RO-2025-2026-Graduate-Academic-Calendar-Feb-27-2026.pdf",
+    "https://www.msvu.ca/academics/faculty-of-education/graduate-programs-in-education/",
+    "https://www.msvu.ca/academics/online-learning/online-program-offerings/",
+    "https://www.msvu.ca/wp-content/uploads/2014/08/RO-UG-Calendar-2026-2027-Sept-9-compressed.pdf",
+    "https://www.msvu.ca/academics/professional-studies-at-the-mount/",
+    "https://www.msvu.ca/academics/university-academic-calendars/graduate-academic-calendar/admissions/"
+  ],
+  "lastVerified": "2026-12"
+}

@@ -1,0 +1,1198 @@
+{
+  "id": "acadia",
+  "name": "Acadia University",
+  "shortName": "Acadia",
+  "city": "Wolfville",
+  "lat": 45.0875,
+  "lng": -64.3667,
+  "campuses": [
+    "Wolfville"
+  ],
+  "founded": 1838,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www2.acadiau.ca",
+  "programsUrl": "https://www2.acadiau.ca/academics.html",
+  "summary": "Acadia University is a primarily undergraduate university in Wolfville, Nova Scotia, offering 200+ degree options across the Faculties of Arts, Pure & Applied Science, Professional Studies and Theology. It also offers about 18 graduate programs, and Acadia Divinity College is its affiliated Faculty of Theology.",
+  "highlights": [
+    "200+ undergraduate degree options, nearly all four-year programs",
+    "About 18 graduate programs, normally 1-2 years",
+    "Computer Science programs accredited by CIPS",
+    "Bachelor of Kinesiology accredited by CCUPEKA",
+    "Environmental Science BSc accredited by ECO Canada",
+    "Engineering starts at Acadia and finishes at Dalhousie University"
+  ],
+  "tuition": {
+    "year": null,
+    "domesticUndergrad": null,
+    "internationalUndergrad": null,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "Not verified (official fee pages could not be reached).",
+    "url": null
+  },
+  "admissions": {
+    "undergradMinimum": null,
+    "gradMinimum": null,
+    "englishRequirement": "Graduate English requirements changed effective January 21, 2026; Duolingo English Test not accepted for graduate admission.",
+    "applicationDeadline": "Undergraduate applications open after October 1; many graduate programs Feb 1 (Psychology Dec 15).",
+    "url": "https://www2.acadiau.ca/admissions/graduate-application.html"
+  },
+  "experiential": [],
+  "programs": [
+    {
+      "name": "Business Administration",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Business & Economics",
+      "keywords": [
+        "business",
+        "management",
+        "commerce",
+        "BBA"
+      ],
+      "duration": "4 years",
+      "description": "Undergraduate business program in the Faculty of Professional Studies (F.C. Manning School of Business).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/business-administration.html"
+    },
+    {
+      "name": "Canadian Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "Canada",
+        "Canadian culture",
+        "interdisciplinary"
+      ],
+      "duration": null,
+      "description": "Interdisciplinary Arts program on Canadian society, culture and politics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/canadian-studies.html"
+    },
+    {
+      "name": "Classical Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "classics",
+        "Greek",
+        "Latin",
+        "ancient history"
+      ],
+      "duration": "4 years",
+      "description": "Study of ancient Greek and Roman civilization; offered as BA, BA Honours, double major or minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/classics.html"
+    },
+    {
+      "name": "Computer Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BCS",
+        "BACS",
+        "BSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "software",
+        "programming",
+        "computing",
+        "applied computer science"
+      ],
+      "duration": "4 years",
+      "description": "Jodrey School of Computer Science offers several degrees including an applied option; programs are accredited by CIPS.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/computer-science.html"
+    },
+    {
+      "name": "Creative Arts",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "visual arts",
+        "music",
+        "theatre",
+        "art"
+      ],
+      "duration": null,
+      "description": "Foundational training in music, theatre and visual arts with the opportunity to specialize in one area.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/creative-arts.html"
+    },
+    {
+      "name": "Economics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Business & Economics",
+      "keywords": [
+        "economics",
+        "policy",
+        "data",
+        "modelling"
+      ],
+      "duration": null,
+      "description": "Offered as a BA (people, policy, society) or BSc (data, math, modelling).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/economics.html"
+    },
+    {
+      "name": "Education",
+      "level": "undergraduate",
+      "credentials": [
+        "BEd"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Education",
+      "keywords": [
+        "teaching",
+        "teacher education",
+        "BEd",
+        "teacher certification"
+      ],
+      "duration": null,
+      "description": "School of Education Bachelor of Education, including a two-year advanced-standing pathway for students with prior university study.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/education.html"
+    },
+    {
+      "name": "Engineering",
+      "level": "undergraduate",
+      "credentials": [
+        "BASc",
+        "CAS"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Engineering",
+      "keywords": [
+        "engineering",
+        "applied science",
+        "Dalhousie transfer"
+      ],
+      "duration": null,
+      "description": "Begin engineering studies at Acadia, then complete the degree at Dalhousie University.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/engineering-applied-science.html"
+    },
+    {
+      "name": "English",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "literature",
+        "creative writing",
+        "writing"
+      ],
+      "duration": null,
+      "description": "English with major, honours, co-op or minor options; undergraduates can complete a creative writing thesis.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/english.html"
+    },
+    {
+      "name": "Environmental and Sustainability Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BCD"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "sustainability",
+        "environment",
+        "climate",
+        "policy"
+      ],
+      "duration": null,
+      "description": "Interdisciplinary study of environment and sustainability, offered as BA or Bachelor of Community Development.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-sustainability-studies.html"
+    },
+    {
+      "name": "Environmental Geoscience",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geoscience",
+        "earth science",
+        "environment",
+        "geology"
+      ],
+      "duration": null,
+      "description": "Early years combine geology and environmental science with supporting biology, chemistry, math and physics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-geoscience.html"
+    },
+    {
+      "name": "Environmental Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environment",
+        "ecology",
+        "earth science",
+        "ECO Canada"
+      ],
+      "duration": null,
+      "description": "Draws on biology, earth science, chemistry and policy; BSc and BSc Honours are accredited by ECO Canada.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-science.html"
+    },
+    {
+      "name": "Geology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "earth science",
+        "rocks",
+        "minerals"
+      ],
+      "duration": null,
+      "description": "Core geology with chemistry, math and physics in the first two years; meets Nova Scotia requirements to apply for professional geoscience registration.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/geology.html"
+    },
+    {
+      "name": "Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "biology",
+        "ecology",
+        "genetics",
+        "health science"
+      ],
+      "duration": "4 years",
+      "description": "Curriculum organized around Health Science, Biodiversity and Ecology, and Genetics and Evolution.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/biology.html"
+    },
+    {
+      "name": "Chemistry",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "chemistry",
+        "lab",
+        "biochemistry"
+      ],
+      "duration": null,
+      "description": "BSc with a chemistry major or Honours BSc.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": "Grade 12 chemistry (min. 60%) and pre-calculus mathematics",
+      "url": "https://www2.acadiau.ca/academics/undergraduate/chemistry.html"
+    },
+    {
+      "name": "Physics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "physics",
+        "astronomy",
+        "math"
+      ],
+      "duration": null,
+      "description": "Undergraduate BSc program in physics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/physics.html"
+    },
+    {
+      "name": "Applied Bioscience",
+      "level": "undergraduate",
+      "credentials": [
+        "Bachelor of Applied Bioscience"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "bioscience",
+        "biotechnology",
+        "applied biology"
+      ],
+      "duration": null,
+      "description": "Bachelor of Applied Bioscience degree.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/bioscience.html"
+    },
+    {
+      "name": "Nutrition and Dietetics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc Nutrition",
+        "BSc Nutrition Honours"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "nutrition",
+        "dietetics",
+        "food",
+        "dietitian"
+      ],
+      "duration": null,
+      "description": "BSc in Nutrition with honours option and streams in Consumer Food, Kinesiology or Dietetics.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/nutrition-dietetics.html"
+    },
+    {
+      "name": "Kinesiology",
+      "level": "undergraduate",
+      "credentials": [
+        "BKin"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Health Sciences",
+      "keywords": [
+        "kinesiology",
+        "exercise science",
+        "athletic therapy",
+        "sport"
+      ],
+      "duration": null,
+      "description": "CCUPEKA-accredited Bachelor of Kinesiology with specializations including Exercise Science and Training, Athletic Therapy, Psychology, Biology and Nutrition.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/kinesiology.html"
+    },
+    {
+      "name": "Community Development",
+      "level": "undergraduate",
+      "credentials": [
+        "BCD"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Social Sciences",
+      "keywords": [
+        "community development",
+        "recreation management",
+        "outdoor education",
+        "community wellness"
+      ],
+      "duration": null,
+      "description": "Bachelor of Community Development with specializations such as recreation management, community wellness, social activism, and outdoor and adventure education; emphasizes practical experience.",
+      "experiential": [],
+      "options": [
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/community-development.html"
+    },
+    {
+      "name": "History",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "Canadian history",
+        "world history"
+      ],
+      "duration": null,
+      "description": "Undergraduate BA program in history.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/history.html"
+    },
+    {
+      "name": "Law and Society",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "law",
+        "pre-law",
+        "justice",
+        "legal studies"
+      ],
+      "duration": null,
+      "description": "Interdisciplinary program drawing on law, politics, government and philosophy of law.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/law-and-society.html"
+    },
+    {
+      "name": "Music",
+      "level": "undergraduate",
+      "credentials": [
+        "BMus",
+        "BA",
+        "BMT"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "music",
+        "performance",
+        "music therapy",
+        "composition"
+      ],
+      "duration": null,
+      "description": "Bachelor of Music, Bachelor of Arts (Music) and Bachelor of Music Therapy.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/music.html"
+    },
+    {
+      "name": "Politics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "political science",
+        "government",
+        "politics"
+      ],
+      "duration": null,
+      "description": "Undergraduate BA program in politics.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/politics.html"
+    },
+    {
+      "name": "Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "psychology",
+        "mental health",
+        "neuroscience",
+        "behaviour"
+      ],
+      "duration": null,
+      "description": "Offered as BA or BSc, with lab courses capped at 35 and seminars of about 20 students.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/psychology.html"
+    },
+    {
+      "name": "Theatre",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "theatre",
+        "drama",
+        "acting",
+        "production"
+      ],
+      "duration": "4 years",
+      "description": "Four-year theatre program with performance and production streams.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/theatre.html"
+    },
+    {
+      "name": "Women's and Gender Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "gender",
+        "feminism",
+        "women's studies"
+      ],
+      "duration": null,
+      "description": "Offered as major, double major, honours or minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/womens-gender.html"
+    },
+    {
+      "name": "German",
+      "level": "undergraduate",
+      "credentials": [],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "German",
+        "language",
+        "Europe"
+      ],
+      "duration": null,
+      "description": "German language and culture courses in the Faculty of Arts (credential not confirmed).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/undergraduate/german.html"
+    },
+    {
+      "name": "Mathematics and Statistics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "statistics",
+        "data",
+        "mathematics education"
+      ],
+      "duration": null,
+      "description": "Mathematics and statistics with honours and integrated BSc/BEd (Mathematics Education) options.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://math.acadiau.ca/our-programs.html"
+    },
+    {
+      "name": "Philosophy",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "philosophy",
+        "ethics",
+        "logic"
+      ],
+      "duration": null,
+      "description": "Undergraduate BA program in philosophy.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics.html"
+    },
+    {
+      "name": "Sociology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "society",
+        "social justice"
+      ],
+      "duration": null,
+      "description": "Undergraduate BA program in sociology.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics.html"
+    },
+    {
+      "name": "French",
+      "level": "undergraduate",
+      "credentials": [
+        "BA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "French",
+        "francophone",
+        "language"
+      ],
+      "duration": null,
+      "description": "Undergraduate BA program in French.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics.html"
+    },
+    {
+      "name": "Theology",
+      "level": "undergraduate",
+      "credentials": [
+        "BTh"
+      ],
+      "faculty": "Faculty of Theology (Acadia Divinity College)",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "theology",
+        "ministry",
+        "Bible",
+        "Christian studies"
+      ],
+      "duration": "3 years",
+      "description": "90-credit-hour Bachelor of Theology (three years full time) from Acadia Divinity College; degrees awarded by Acadia University.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://acadiadiv.ca/programs/"
+    },
+    {
+      "name": "Christian Studies",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Theology (Acadia Divinity College)",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "Christian studies",
+        "online",
+        "theology"
+      ],
+      "duration": null,
+      "description": "Certificate that can be completed entirely online; credits can count toward the Bachelor of Theology.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://acadiadiv.ca/programs/"
+    },
+    {
+      "name": "English",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "literature",
+        "English",
+        "graduate"
+      ],
+      "duration": "12 months",
+      "description": "Small MA program completed over 12 months.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/english.html"
+    },
+    {
+      "name": "Political Science",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "political science",
+        "public policy",
+        "government"
+      ],
+      "duration": "12 months",
+      "description": "12-month master's preparing students for public/private sector work or PhD study.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/political-science.html"
+    },
+    {
+      "name": "Social and Political Thought",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "political theory",
+        "social theory",
+        "interdisciplinary"
+      ],
+      "duration": null,
+      "description": "Interdisciplinary MA in social and political thought.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/social-political-thought.html"
+    },
+    {
+      "name": "Sociology",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "social research"
+      ],
+      "duration": "1 year",
+      "description": "One-year MA in sociology.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/sociology.html"
+    },
+    {
+      "name": "Applied Geomatics",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "GIS",
+        "geomatics",
+        "remote sensing",
+        "NSCC"
+      ],
+      "duration": "2 years",
+      "description": "Two-year MSc offered jointly with Nova Scotia Community College.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/applied-geomatics.html"
+    },
+    {
+      "name": "Biology",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "biology",
+        "ecology",
+        "research"
+      ],
+      "duration": "2 years",
+      "description": "Two-year research MSc in biology.",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/biology.html"
+    },
+    {
+      "name": "Chemistry",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "chemistry",
+        "research"
+      ],
+      "duration": "2 years",
+      "description": "Advanced chemistry courses plus a research project.",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/chemistry.html"
+    },
+    {
+      "name": "Computer Science",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "computer science",
+        "AI",
+        "software",
+        "co-op"
+      ],
+      "duration": "2 years",
+      "description": "Thesis-based or project-based MSc, normally two years, with a co-op option.",
+      "experiential": [
+        "coop",
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/computer-science.html"
+    },
+    {
+      "name": "Environmental Science",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environment",
+        "ecology",
+        "research"
+      ],
+      "duration": "2 years",
+      "description": "Research-focused graduate program in environmental science.",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/environmental-science.html"
+    },
+    {
+      "name": "Geology",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "earth science",
+        "thesis"
+      ],
+      "duration": "2 years",
+      "description": "Five advanced courses and a thesis.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://ees.acadiau.ca/graduate_studies.html"
+    },
+    {
+      "name": "Mathematics and Statistics",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "statistics",
+        "data science",
+        "co-op"
+      ],
+      "duration": "2 years",
+      "description": "Graduate program with a co-operative education option of eight months of industry work terms or internships.",
+      "experiential": [
+        "coop",
+        "internship"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/mathematics-and-statistics.html"
+    },
+    {
+      "name": "Psychology",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Pure & Applied Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "clinical psychology",
+        "psychology",
+        "mental health"
+      ],
+      "duration": "2 years",
+      "description": "Clinical training leading toward registration as a psychologist in some provinces.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/psychology.html"
+    },
+    {
+      "name": "Applied Kinesiology",
+      "level": "graduate",
+      "credentials": [],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Health Sciences",
+      "keywords": [
+        "kinesiology",
+        "exercise",
+        "coaching"
+      ],
+      "duration": null,
+      "description": "Three pathways: Applied Research, Exercise, and Coaching (exact credential name not confirmed).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/applied-kinesiology.html"
+    },
+    {
+      "name": "Community Development",
+      "level": "graduate",
+      "credentials": [],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Social Sciences",
+      "keywords": [
+        "community development",
+        "social change"
+      ],
+      "duration": "2 years",
+      "description": "Small, interdisciplinary two-year program (exact credential name not confirmed).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www2.acadiau.ca/academics/graduate/community-development.html"
+    },
+    {
+      "name": "Education",
+      "level": "graduate",
+      "credentials": [
+        "MEd"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Education",
+      "keywords": [
+        "MEd",
+        "counselling",
+        "curriculum studies",
+        "inclusive education",
+        "teachers"
+      ],
+      "duration": null,
+      "description": "MEd programs in Counselling (CCPA certification-aligned; moving to a School of Counselling), Curriculum Studies (10 courses / 30 credit hours) and Inclusive Education.",
+      "experiential": [],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://med.acadiau.ca/programs.html"
+    },
+    {
+      "name": "Educational Studies",
+      "level": "graduate",
+      "credentials": [
+        "PhD"
+      ],
+      "faculty": "Faculty of Professional Studies",
+      "field": "Education",
+      "keywords": [
+        "PhD",
+        "education research",
+        "doctorate"
+      ],
+      "duration": null,
+      "description": "Inter-university PhD offered jointly with Mount Saint Vincent University and St. Francis Xavier University.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://gradstudies.acadiau.ca/home.html"
+    },
+    {
+      "name": "Divinity",
+      "level": "graduate",
+      "credentials": [
+        "MDiv"
+      ],
+      "faculty": "Faculty of Theology (Acadia Divinity College)",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "ministry",
+        "pastor",
+        "seminary"
+      ],
+      "duration": null,
+      "description": "Master of Divinity from Acadia Divinity College, ATS-accredited.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://acadiadiv.ca/programs/"
+    },
+    {
+      "name": "Theology",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Theology (Acadia Divinity College)",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "theology",
+        "biblical studies",
+        "seminary"
+      ],
+      "duration": null,
+      "description": "Master of Arts (Theology) from Acadia Divinity College, ATS-accredited.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://acadiadiv.ca/programs/"
+    },
+    {
+      "name": "Ministry",
+      "level": "graduate",
+      "credentials": [
+        "DMin"
+      ],
+      "faculty": "Faculty of Theology (Acadia Divinity College)",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "Doctor of Ministry",
+        "pastoral leadership"
+      ],
+      "duration": null,
+      "description": "Doctor of Ministry from Acadia Divinity College, ATS-accredited.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://acadiadiv.ca/programs/"
+    }
+  ],
+  "sources": [
+    "https://www2.acadiau.ca/academics.html",
+    "https://gradstudies.acadiau.ca/home.html",
+    "https://med.acadiau.ca/programs.html",
+    "https://acadiadiv.ca/programs/",
+    "https://math.acadiau.ca/our-programs.html",
+    "https://ees.acadiau.ca/graduate_studies.html",
+    "https://www2.acadiau.ca/admissions/graduate-application.html"
+  ],
+  "lastVerified": "2026-12"
+}

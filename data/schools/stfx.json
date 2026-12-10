@@ -1,0 +1,1625 @@
+{
+  "id": "stfx",
+  "name": "St. Francis Xavier University",
+  "shortName": "StFX",
+  "city": "Antigonish",
+  "lat": 45.6196,
+  "lng": -61.9946,
+  "campuses": [
+    "Antigonish"
+  ],
+  "founded": 1853,
+  "language": "English",
+  "enrolment": null,
+  "website": "https://www.stfx.ca",
+  "programsUrl": "https://www.stfx.ca/programs-courses/programs",
+  "summary": "St. Francis Xavier University is a primarily undergraduate university in Antigonish, Nova Scotia, with a Faculty of Arts, Faculty of Science, the Gerald Schwartz School of Business and a Faculty of Education. It is known for its residential campus, service learning, and graduate programs in education and adult education delivered largely online.",
+  "highlights": [
+    "Only terminal MA in Celtic Studies in North America",
+    "Applied Forensic Psychology: described as the only undergraduate program of its kind in Canada",
+    "Society of Actuaries UCAP-recognized actuarial science program",
+    "Finance program affiliated with the CFA Institute; Management & Leadership accredited by the Canadian Institute of Management",
+    "Exchange partners: 40+ institutions in 23 countries",
+    "Co-op available for all BBA majors; many co-op programs CEWIL-accredited"
+  ],
+  "tuition": {
+    "year": "2026-27",
+    "domesticUndergrad": null,
+    "internationalUndergrad": null,
+    "domesticGrad": null,
+    "internationalGrad": null,
+    "note": "Official 2026-27 fee schedule could not be verified. Third-party sources cite base tuition of about $10,340 plus an international student fee of about $11,760 (non-Nursing); Nursing and some programs differ; compulsory fees extra.",
+    "url": "https://www.stfx.ca"
+  },
+  "admissions": {
+    "undergradMinimum": "Overall 70% average in Grade 12 university preparatory courses, no mark below 65% in required subjects; limited-enrolment programs are competitive",
+    "gradMinimum": null,
+    "englishRequirement": "IELTS 6.5 overall with no band below 6.0",
+    "applicationDeadline": null,
+    "url": "https://www.stfx.ca/applications-admissions/admissions-information/admission-requirements/admission-requirements-high"
+  },
+  "experiential": [
+    {
+      "type": "service-learning",
+      "name": "Service Learning",
+      "description": "Students partner with a community organization on a service learning project connected to their courses.",
+      "url": "https://www.stfx.ca/study"
+    },
+    {
+      "type": "coop",
+      "name": "Co-operative Education",
+      "description": "Co-op is available for all BBA majors and other programs; many StFX co-op programs are accredited by CEWIL Canada.",
+      "url": "https://www.stfx.ca/sites/default/files/documents/2026-2027%20Academic%20Calendar_July3.pdf"
+    },
+    {
+      "type": "exchange",
+      "name": "International Student Exchange",
+      "description": "Study for one or two semesters at a partner university (40+ institutions in 23 countries) while paying StFX tuition; requires over 70% average; not in the final term.",
+      "url": "https://www.stfx.ca/student-services/international"
+    },
+    {
+      "type": "research",
+      "name": "Undergraduate Research with Faculty",
+      "description": "Students can team up with faculty to collaborate on research; honours programs include a thesis.",
+      "url": "https://www.stfx.ca/study"
+    },
+    {
+      "type": "entrepreneurship",
+      "name": "DiscoverBox Innovation Centre & Enactus",
+      "description": "Business students take part in pitch competitions and work with the DiscoverBox innovation centre and the Enactus student society.",
+      "url": "https://www.stfx.ca/programs-courses/programs/entrepreneurship"
+    }
+  ],
+  "programs": [
+    {
+      "name": "Anthropology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "archaeology",
+        "human evolution",
+        "culture",
+        "linguistics"
+      ],
+      "duration": "4 years",
+      "description": "Introduces anthropological perspectives and methods in human evolution, archaeology, social anthropology and linguistic anthropology.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/anthropology"
+    },
+    {
+      "name": "Art History & Studio Art",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "art history",
+        "studio art",
+        "painting",
+        "drawing",
+        "architecture"
+      ],
+      "duration": null,
+      "description": "The Art Department pairs art historians with practising artists; Art History and Studio Art are offered as minors and art courses may be used as electives or a pair.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/art"
+    },
+    {
+      "name": "Aquatic Resources",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "oceans",
+        "freshwater",
+        "fisheries",
+        "marine",
+        "water resources"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary study of freshwater and ocean ecosystems and the effects of human use on water and aquatic resources; offered as a BA or BSc.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/aquatic-resources"
+    },
+    {
+      "name": "Catholic Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "Catholicism",
+        "theology",
+        "religion",
+        "church history"
+      ],
+      "duration": "4 years",
+      "description": "Draws on art, history, literary studies, religious studies, philosophy and the social sciences to examine the influence of Catholicism on world culture, history and moral life.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/catholic-studies"
+    },
+    {
+      "name": "Celtic Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Gaelic",
+        "Scottish Gaelic",
+        "Irish",
+        "Celtic languages",
+        "Celtic history"
+      ],
+      "duration": "4 years",
+      "description": "Study of Celtic-speaking peoples and their languages, literatures and histories.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/celtic-studies"
+    },
+    {
+      "name": "Classical Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "classics",
+        "Latin",
+        "Ancient Greek",
+        "antiquity"
+      ],
+      "duration": null,
+      "description": "Explores Ancient Greek and Latin literature; available as a minor.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/classical-studies"
+    },
+    {
+      "name": "Climate & Environment",
+      "level": "undergraduate",
+      "credentials": [
+        "Bachelor of Arts and Science",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "climate change",
+        "environment",
+        "sustainability",
+        "environmental science"
+      ],
+      "duration": "4 years",
+      "description": "Direct-entry interdisciplinary Bachelor of Arts and Science drawing courses from both the Faculty of Arts and the Faculty of Science.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/climate-environment"
+    },
+    {
+      "name": "Development Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA Honours",
+        "BA Joint Major",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "international development",
+        "Global South",
+        "community development",
+        "global studies"
+      ],
+      "duration": "4 years",
+      "description": "Development theory and practice, especially at the community level in the Global South, Canada and Atlantic Canada, starting with DEVS 101 in first year.",
+      "experiential": [],
+      "options": [
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/development-studies"
+    },
+    {
+      "name": "Economics",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc",
+        "BBA Honours (Economics concentration)",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Business & Economics",
+      "keywords": [
+        "economics",
+        "econ",
+        "finance",
+        "policy"
+      ],
+      "duration": "4 years",
+      "description": "Offered as a BA, BSc, or BBA honours with a concentration in Economics; begins with Introductory Economics (ECON 101/102).",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/economics"
+    },
+    {
+      "name": "English",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "literature",
+        "writing",
+        "creative writing",
+        "English literature"
+      ],
+      "duration": "4 years",
+      "description": "Study of literature across periods, genres and media with a focus on research and writing skills.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/english"
+    },
+    {
+      "name": "History",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "Canadian history",
+        "world history"
+      ],
+      "duration": "4 years",
+      "description": "Bachelor of Arts program in History in the Faculty of Arts.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs"
+    },
+    {
+      "name": "Humanities Colloquium",
+      "level": "undergraduate",
+      "credentials": [
+        "BA (first-year option)"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "great books",
+        "humanities",
+        "first year",
+        "philosophy",
+        "history"
+      ],
+      "duration": "1 year",
+      "description": "First-year Arts option in which enrolled students take the same sections of Philosophy, English, and History or Art History.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/humanities-colloquium"
+    },
+    {
+      "name": "Social Justice Colloquium",
+      "level": "undergraduate",
+      "credentials": [
+        "BA (first-year option)"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "social justice",
+        "first year",
+        "activism",
+        "equity"
+      ],
+      "duration": "1 year",
+      "description": "First-year Arts colloquium option focused on social justice.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/social-justice-colloquium"
+    },
+    {
+      "name": "Modern Languages (French, Spanish, German, Mi'kmaq)",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "French",
+        "Spanish",
+        "German",
+        "Mi'kmaq",
+        "languages"
+      ],
+      "duration": "4 years",
+      "description": "Courses in French, Spanish, German and Mi'kmaq that examine the relationship between language and culture; French and Spanish are offered as BA majors.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/modern-languages"
+    },
+    {
+      "name": "Music",
+      "level": "undergraduate",
+      "credentials": [
+        "BMus",
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "music",
+        "jazz",
+        "performance",
+        "composition"
+      ],
+      "duration": "4 years",
+      "description": "Bachelor of Music delivered in person; music is also a BA major subject and an arts minor.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs"
+    },
+    {
+      "name": "Philosophy",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "philosophy",
+        "ethics",
+        "political philosophy",
+        "logic"
+      ],
+      "duration": "4 years",
+      "description": "Department with particular strengths in the history of philosophy, especially ancient and mediaeval, plus ethics, theory of rights and political philosophy.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/philosophy"
+    },
+    {
+      "name": "Political Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Advanced Major",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "politics",
+        "government",
+        "international relations",
+        "political science"
+      ],
+      "duration": "4 years",
+      "description": "BA with major, advanced major or honours; courses are organized into four sub-fields.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Advanced Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/political-science"
+    },
+    {
+      "name": "Public Policy and Governance",
+      "level": "undergraduate",
+      "credentials": [
+        "Bachelor of Arts in Public Policy & Governance"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "public policy",
+        "governance",
+        "public administration",
+        "government"
+      ],
+      "duration": "4 years",
+      "description": "Applied, focused direct-entry undergraduate degree in public policy and governance, one of few of its kind in Canada.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/public-policy-governance"
+    },
+    {
+      "name": "Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BSc",
+        "BA Honours",
+        "BSc Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Social Sciences",
+      "keywords": [
+        "psychology",
+        "mental health",
+        "neuroscience",
+        "behaviour"
+      ],
+      "duration": "4 years",
+      "description": "Major or honours in Psychology, available in both the BA and BSc.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/psychology"
+    },
+    {
+      "name": "Applied Forensic Psychology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA in Applied Forensic Psychology"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "forensic psychology",
+        "criminology",
+        "justice",
+        "criminal behaviour"
+      ],
+      "duration": "4 years",
+      "description": "Direct-entry four-year program described by StFX as the only undergraduate program of its kind in Canada.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/applied-forensic-psychology"
+    },
+    {
+      "name": "Religious Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Theology & Religious Studies",
+      "keywords": [
+        "world religions",
+        "Buddhism",
+        "Islam",
+        "Christianity",
+        "Indigenous traditions"
+      ],
+      "duration": "4 years",
+      "description": "Studies Indigenous traditions, Hinduism, Buddhism, Taoism, Confucianism, Judaism, Christianity, Islam and contemporary religious movements.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/religious-studies"
+    },
+    {
+      "name": "Sociology",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "BA Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "society",
+        "social theory",
+        "inequality"
+      ],
+      "duration": "4 years",
+      "description": "Begins with SOCI 101 and 102, introducing the foundational concepts and methods of sociology.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/sociology"
+    },
+    {
+      "name": "Women's and Gender Studies",
+      "level": "undergraduate",
+      "credentials": [
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Social Sciences",
+      "keywords": [
+        "gender studies",
+        "feminism",
+        "women's studies",
+        "queer studies"
+      ],
+      "duration": "4 years",
+      "description": "Interdisciplinary program beginning with WGST 100, an introduction to feminist theory and perspectives.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/womens-gender-studies"
+    },
+    {
+      "name": "Health",
+      "level": "undergraduate",
+      "credentials": [
+        "Bachelor of Arts and Science in Health"
+      ],
+      "faculty": "Faculty of Arts / Faculty of Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "health studies",
+        "public health",
+        "pre-med",
+        "health innovation"
+      ],
+      "duration": "4 years",
+      "description": "Direct-entry interdisciplinary degree drawing on biology, psychology, sociology, chemistry and other disciplines, with a fourth-year project addressing a health problem or developing a health innovation.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/health"
+    },
+    {
+      "name": "Human Kinetics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc in Human Kinetics"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "kinesiology",
+        "exercise science",
+        "physical education",
+        "sport"
+      ],
+      "duration": "4 years",
+      "description": "Human Kinetics degree program at StFX.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/human-kinetics"
+    },
+    {
+      "name": "Human Nutrition",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc in Human Nutrition"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "dietetics",
+        "nutrition",
+        "dietitian",
+        "food"
+      ],
+      "duration": "4 years",
+      "description": "Prepares graduates to help individuals, groups and populations achieve nutrition and health-related goals.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/human-nutrition"
+    },
+    {
+      "name": "Nursing",
+      "level": "undergraduate",
+      "credentials": [
+        "BScN"
+      ],
+      "faculty": "Rankin School of Nursing (Faculty of Science)",
+      "field": "Nursing",
+      "keywords": [
+        "nursing",
+        "RN",
+        "registered nurse",
+        "BScN"
+      ],
+      "duration": "4 years (accelerated option available)",
+      "description": "Bachelor of Science in Nursing from the Rankin School of Nursing; an Accelerated Option lets eligible students complete the degree in less than four years.",
+      "experiential": [],
+      "options": [
+        "Accelerated"
+      ],
+      "admission": "Grade 12 English, math, biology, chemistry and one other university preparatory course (per academic calendar)",
+      "url": "https://www.stfx.ca/programs-courses/programs/nursing"
+    },
+    {
+      "name": "Accelerated Nursing",
+      "level": "undergraduate",
+      "credentials": [
+        "BScN"
+      ],
+      "faculty": "Rankin School of Nursing (Faculty of Science)",
+      "field": "Nursing",
+      "keywords": [
+        "accelerated nursing",
+        "second degree nursing",
+        "BScN"
+      ],
+      "duration": null,
+      "description": "Accelerated option to earn the BScN in less time than the standard four-year program.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/accelerated-nursing-program"
+    },
+    {
+      "name": "Actuarial Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Concentration",
+        "Post-Baccalaureate Diploma"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "actuary",
+        "insurance",
+        "risk",
+        "statistics"
+      ],
+      "duration": "4 years",
+      "description": "Recognized by the Society of Actuaries as a UCAP institution; pathways include a major, a concentration and a post-baccalaureate diploma.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/actuarial-science"
+    },
+    {
+      "name": "Biology",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "biology",
+        "ecology",
+        "genetics",
+        "marine biology",
+        "pre-med"
+      ],
+      "duration": "4 years",
+      "description": "Covers biology from the cell to global ecosystems with streams in cell and molecular, animal, plant and aquatic biology; joint programs with Psychology, Chemistry, Math and Physics.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Joint",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/biology"
+    },
+    {
+      "name": "Chemistry",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BSc Honours",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "chemistry",
+        "biochemistry",
+        "lab science"
+      ],
+      "duration": "4 years",
+      "description": "Bachelor of Science program in Chemistry.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs"
+    },
+    {
+      "name": "Computer Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "programming",
+        "software",
+        "coding",
+        "AI"
+      ],
+      "duration": "4 years",
+      "description": "Faculty of Science program; first year introduces programming and data structures.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/computer-science"
+    },
+    {
+      "name": "Data Science",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "Minor",
+        "Certificate"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "data science",
+        "analytics",
+        "machine learning",
+        "statistics"
+      ],
+      "duration": "4 years",
+      "description": "Housed in the Department of Mathematics and Statistics; offered as a BSc, minor or certificate.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/data-science"
+    },
+    {
+      "name": "Earth and Environmental Sciences",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "earth science",
+        "environmental science",
+        "geoscience"
+      ],
+      "duration": "4 years",
+      "description": "Uses physical, chemical, biological and mathematical methods to study Earth's materials, behaviour, history and environment.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/earth-environmental-sciences"
+    },
+    {
+      "name": "Mathematics & Statistics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "BA",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "math",
+        "statistics",
+        "applied math",
+        "stats"
+      ],
+      "duration": "4 years",
+      "description": "Students can focus on mathematics, statistics or both; graduates have gone to employers such as Statistics Canada, CRA, banks and insurers.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Honours",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/math-statistics"
+    },
+    {
+      "name": "Physics",
+      "level": "undergraduate",
+      "credentials": [
+        "BSc",
+        "Minor"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "physics",
+        "astrophysics",
+        "engineering physics"
+      ],
+      "duration": "4 years",
+      "description": "Bachelor of Science program in Physics.",
+      "experiential": [],
+      "options": [
+        "Major",
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs"
+    },
+    {
+      "name": "Engineering",
+      "level": "diploma",
+      "credentials": [
+        "Diploma in Engineering"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Engineering",
+      "keywords": [
+        "engineering",
+        "pre-engineering",
+        "transfer"
+      ],
+      "duration": null,
+      "description": "Engineering program at StFX (common first years of engineering study).",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/engineering"
+    },
+    {
+      "name": "Accounting",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "accounting",
+        "CPA",
+        "audit",
+        "tax"
+      ],
+      "duration": "4 years",
+      "description": "Prepares students for the CPA designation, with courses giving exemptions for direct entry to the CPA Professional Education Program.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/accounting"
+    },
+    {
+      "name": "Business Intelligence and Analytics",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "business analytics",
+        "data",
+        "business intelligence"
+      ],
+      "duration": "4 years",
+      "description": "BBA program area in business intelligence and analytics.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/business-intelligence-analytics"
+    },
+    {
+      "name": "Enterprise Systems",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "information systems",
+        "SAP",
+        "IT project management",
+        "ERP"
+      ],
+      "duration": "4 years",
+      "description": "Focuses on managing IT projects and deploying and configuring business systems such as SAP S/4HANA, Oracle and Power BI.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/enterprise-systems"
+    },
+    {
+      "name": "Entrepreneurship",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "startups",
+        "small business",
+        "innovation",
+        "venture"
+      ],
+      "duration": "4 years",
+      "description": "Built around pitch competitions and work with the DiscoverBox innovation centre and Enactus student society.",
+      "experiential": [
+        "coop",
+        "entrepreneurship"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/entrepreneurship"
+    },
+    {
+      "name": "Entrepreneurship and Human Nutrition",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA",
+        "BSc in Human Nutrition"
+      ],
+      "faculty": "Gerald Schwartz School of Business / Faculty of Science",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "nutrition business",
+        "double degree",
+        "food entrepreneurship"
+      ],
+      "duration": "5 years",
+      "description": "Five-year, two-degree option combining business and human nutrition.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/entrepreneurship-human-nutrition"
+    },
+    {
+      "name": "Finance",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "finance",
+        "investments",
+        "CFA",
+        "banking"
+      ],
+      "duration": "4 years",
+      "description": "Covers investments, portfolio management, derivatives, and corporate and international finance; a CFA Institute affiliated university program.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/finance"
+    },
+    {
+      "name": "International Business",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "global business",
+        "trade",
+        "international"
+      ],
+      "duration": "4 years",
+      "description": "BBA track that includes an option for international exchange at partner institutions.",
+      "experiential": [
+        "coop",
+        "exchange"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/international-business"
+    },
+    {
+      "name": "Management and Leadership",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "management",
+        "leadership",
+        "human resources",
+        "HR"
+      ],
+      "duration": "4 years",
+      "description": "Nationally accredited by the Canadian Institute of Management; includes human resources management.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/management-leadership"
+    },
+    {
+      "name": "Marketing",
+      "level": "undergraduate",
+      "credentials": [
+        "BBA"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "marketing",
+        "advertising",
+        "sales",
+        "digital marketing"
+      ],
+      "duration": "4 years",
+      "description": "Covers consumer behaviour, marketing management, professional sales and business ethics, with digital and social media marketing electives.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Major"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/marketing"
+    },
+    {
+      "name": "Sport Management",
+      "level": "undergraduate",
+      "credentials": [
+        "Minor"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "sport management",
+        "sports business",
+        "athletics"
+      ],
+      "duration": null,
+      "description": "Minor in Sport Management for Business Administration students.",
+      "experiential": [],
+      "options": [
+        "Minor"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/business/programs/undergraduate-bba/minor-sport-management"
+    },
+    {
+      "name": "Education",
+      "level": "undergraduate",
+      "credentials": [
+        "BEd"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "teaching",
+        "teacher",
+        "BEd",
+        "teacher education"
+      ],
+      "duration": "2 years (four semesters)",
+      "description": "Post-undergraduate Bachelor of Education completed over four semesters.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/bachelor-education"
+    },
+    {
+      "name": "Accounting Studies",
+      "level": "diploma",
+      "credentials": [
+        "Post-Baccalaureate Diploma"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "accounting",
+        "CPA",
+        "career change"
+      ],
+      "duration": "2 years",
+      "description": "48-credit program for graduates of non-accounting degrees, providing background for direct entry into the CPA Professional Education Program.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/post-baccalaureate-diploma-accounting-studies"
+    },
+    {
+      "name": "Business Studies",
+      "level": "diploma",
+      "credentials": [
+        "Post-Baccalaureate Diploma"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "business",
+        "post-degree",
+        "management"
+      ],
+      "duration": "2 years",
+      "description": "For graduates of a four-year undergraduate degree in any discipline.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/post-baccalaureate-diploma-business-studies"
+    },
+    {
+      "name": "Digital Marketing",
+      "level": "diploma",
+      "credentials": [
+        "Post-Baccalaureate Diploma"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "digital marketing",
+        "social media",
+        "SEO",
+        "post-degree"
+      ],
+      "duration": "2 years",
+      "description": "Open to students with a university degree in any discipline.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/post-baccalaureate-diploma-digital-marketing"
+    },
+    {
+      "name": "Enterprise IT Management",
+      "level": "diploma",
+      "credentials": [
+        "Post-Baccalaureate Diploma"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "IT management",
+        "enterprise systems",
+        "ERP",
+        "post-degree"
+      ],
+      "duration": "2 years",
+      "description": "Focuses on designing, deploying and managing enterprise systems.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/post-baccalaureate-diploma-enterprise-it-management"
+    },
+    {
+      "name": "Artificial Intelligence",
+      "level": "diploma",
+      "credentials": [
+        "Post-Baccalaureate Diploma"
+      ],
+      "faculty": null,
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "AI",
+        "machine learning",
+        "post-degree"
+      ],
+      "duration": null,
+      "description": "Post-baccalaureate diploma in artificial intelligence.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/post-baccalaureate-diploma-artificial-intelligence"
+    },
+    {
+      "name": "Adult Education",
+      "level": "graduate",
+      "credentials": [
+        "MAdEd"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "adult education",
+        "adult learning",
+        "online masters",
+        "health education"
+      ],
+      "duration": "30 credits, part-time",
+      "description": "Part-time online Master of Adult Education for working professionals; course-based or thesis-based routes, with a concentration in Adult Education and Health.",
+      "experiential": [],
+      "options": [
+        "Online",
+        "Part-time",
+        "Course-based",
+        "Thesis",
+        "Concentration"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-adult-education"
+    },
+    {
+      "name": "Education",
+      "level": "graduate",
+      "credentials": [
+        "MEd"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "MEd",
+        "curriculum",
+        "educational leadership",
+        "administration"
+      ],
+      "duration": null,
+      "description": "Master of Education with thesis (24 credits + 12-credit thesis) or course-based (36 credits) routes; online options in Administration & Policy and Curriculum & Instruction.",
+      "experiential": [],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-education"
+    },
+    {
+      "name": "Educational Studies",
+      "level": "graduate",
+      "credentials": [
+        "PhD"
+      ],
+      "faculty": "Faculty of Education",
+      "field": "Education",
+      "keywords": [
+        "PhD education",
+        "doctorate",
+        "educational research"
+      ],
+      "duration": "Full-time, 42 credits",
+      "description": "Inter-university PhD in Educational Studies offered with Acadia University and Mount Saint Vincent University.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/phd-educational-studies"
+    },
+    {
+      "name": "Biology",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "MSc biology",
+        "research",
+        "ecology"
+      ],
+      "duration": null,
+      "description": "Research-based Master of Science in Biology.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-science-biology"
+    },
+    {
+      "name": "Chemistry",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "MSc chemistry",
+        "research"
+      ],
+      "duration": null,
+      "description": "Limited-enrolment, thesis-based MSc admitting roughly 1 to 4 students a year.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-science-chemistry"
+    },
+    {
+      "name": "Computer Science",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "MSc computer science",
+        "research",
+        "AI"
+      ],
+      "duration": null,
+      "description": "Limited-enrolment, thesis-based MSc in Computer Science.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-science-computer-science"
+    },
+    {
+      "name": "Earth and Environmental Sciences",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "MSc earth sciences",
+        "environmental science"
+      ],
+      "duration": null,
+      "description": "Master of Science in Earth and Environmental Sciences.",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/graduate-studies"
+    },
+    {
+      "name": "Applied Computer Science",
+      "level": "graduate",
+      "credentials": [
+        "Master of Applied Computer Science"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "MACS",
+        "software",
+        "applied computing",
+        "course-based masters"
+      ],
+      "duration": null,
+      "description": "Course-based master's for students with an undergraduate major in Computer Science or equivalent.",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-applied-computer-science"
+    },
+    {
+      "name": "Celtic Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "Gaelic",
+        "Celtic",
+        "MA Celtic Studies"
+      ],
+      "duration": null,
+      "description": "Described by StFX as the only terminal MA in Celtic Studies in North America; 36 credits of coursework (18) and thesis (18).",
+      "experiential": [],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.stfx.ca/programs-courses/programs/master-arts-celtic-studies"
+    },
+    {
+      "name": "Health Equity",
+      "level": "graduate",
+      "credentials": [
+        "Master of Health Equity",
+        "Graduate Diploma in Health Equity"
+      ],
+      "faculty": null,
+      "field": "Health Sciences",
+      "keywords": [
+        "health equity",
+        "public health",
+        "health policy"
+      ],
+      "duration": null,
+      "description": "Master of Health Equity and Graduate Diploma in Health Equity listed among StFX graduate programs.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/sites/default/files/documents/Guide_Graduate_Studies_September%202026_%20FINAL_0.pdf"
+    },
+    {
+      "name": "Enterprise Technology Management",
+      "level": "graduate",
+      "credentials": [
+        "Master of Enterprise Technology Management"
+      ],
+      "faculty": "Gerald Schwartz School of Business",
+      "field": "Business & Economics",
+      "keywords": [
+        "METM",
+        "technology management",
+        "enterprise systems",
+        "IT leadership"
+      ],
+      "duration": null,
+      "description": "Master of Enterprise Technology Management (METM); a business school page describes it as new for Fall 2027.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.stfx.ca/sites/default/files/documents/Guide_Graduate_Studies_September%202026_%20FINAL_0.pdf"
+    }
+  ],
+  "sources": [
+    "https://www.stfx.ca/programs-courses/programs",
+    "https://www.stfx.ca/sites/default/files/documents/2026-2027%20Academic%20Calendar_July3.pdf",
+    "https://www.stfx.ca/sites/default/files/documents/Guide_Graduate_Studies_September%202026_%20FINAL_0.pdf",
+    "https://www.stfx.ca/programs-courses/graduate-studies",
+    "https://www.stfx.ca/applications-admissions/admissions-information/admission-requirements/admission-requirements-high",
+    "https://www.stfx.ca/study",
+    "https://www.stfx.ca/student-services/international",
+    "https://www.stfx.ca/sites/default/files/documents/International_Exchange-Exchange%20Program%20Presentation_0.pdf",
+    "https://issuu.com/stfx/docs/2026_stfx_undergraduate_viewbook"
+  ],
+  "lastVerified": "2026-12"
+}

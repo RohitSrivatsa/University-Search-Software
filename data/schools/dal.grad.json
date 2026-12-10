@@ -1,0 +1,1599 @@
+{
+  "programs": [
+    {
+      "name": "Agriculture",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Agriculture",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "agricultural sciences",
+        "animal science",
+        "plant science",
+        "food bioscience",
+        "Truro"
+      ],
+      "duration": "MSc 2+ years; PhD 5+ years",
+      "description": "Thesis-based MSc in Agriculture and PhD in Agricultural Sciences (the first agricultural sciences doctorate in Atlantic Canada), with research in agribusiness, bioresources, animal and plant science, agricultural engineering and food bioscience.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Part-time"
+      ],
+      "admission": "MSc: minimum GPA 3.0/4.3 in last 60 credit hours; confirmed supervision by a Faculty of Agriculture member",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/agriculture-msc.html"
+    },
+    {
+      "name": "Architecture",
+      "level": "graduate",
+      "credentials": [
+        "MArch"
+      ],
+      "faculty": "Faculty of Architecture and Planning",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "architecture",
+        "design",
+        "studio",
+        "CACB accredited"
+      ],
+      "duration": "2 years",
+      "description": "Professional two-year Master of Architecture with studio learning, co-op experience and a design thesis; accredited by the CACB.",
+      "experiential": [
+        "coop"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/architecture-march.html"
+    },
+    {
+      "name": "Planning",
+      "level": "graduate",
+      "credentials": [
+        "MPlan",
+        "MPS"
+      ],
+      "faculty": "Faculty of Architecture and Planning",
+      "field": "Fine Arts & Design",
+      "keywords": [
+        "urban planning",
+        "community planning",
+        "regional planning",
+        "CIP accredited"
+      ],
+      "duration": null,
+      "description": "Accredited professional Master of Planning recognized by the Canadian Institute of Planners, plus a thesis-based Master of Planning Studies for advanced research.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Course-based",
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/planning-mplan.html"
+    },
+    {
+      "name": "Computer Science",
+      "level": "graduate",
+      "credentials": [
+        "MCSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "computer science",
+        "AI",
+        "machine learning",
+        "software systems",
+        "HCI"
+      ],
+      "duration": "PhD 5+ years",
+      "description": "Thesis-based research master's and PhD; research clusters include AI and machine learning, software systems and HCI.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": "PhD: normally a master's in computer science or related field with at least an A- average",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/computer-science-mcsc.html"
+    },
+    {
+      "name": "Applied Computer Science",
+      "level": "graduate",
+      "credentials": [
+        "MACSc"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "applied computer science",
+        "software development",
+        "professional master's",
+        "co-op",
+        "MACS"
+      ],
+      "duration": "16 months",
+      "description": "16-month course-based professional master's: three academic terms plus a work term (industrial internship, entrepreneurial internship or project stream).",
+      "experiential": [
+        "coop",
+        "internship"
+      ],
+      "options": [
+        "Course-based"
+      ],
+      "admission": "Four-year degree with minimum GPA 3.0 and emphasis on technical courses; knowledge equivalent to second-year CS core; admissions interview",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/applied-computer-science-macsc.html"
+    },
+    {
+      "name": "Digital Innovation",
+      "level": "graduate",
+      "credentials": [
+        "MDI"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "digital innovation",
+        "data science",
+        "digital business",
+        "health informatics"
+      ],
+      "duration": null,
+      "description": "Professional master's for graduates of diverse disciplines combining coursework, projects and internships, with specializations in Data Science, Digital Business and Health Informatics.",
+      "experiential": [
+        "internship"
+      ],
+      "options": [
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": "Four-year undergraduate or graduate degree, minimum GPA 3.0; September intake only",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html"
+    },
+    {
+      "name": "Health Informatics",
+      "level": "certificate",
+      "credentials": [
+        "Certificate"
+      ],
+      "faculty": "Faculty of Computer Science",
+      "field": "Computer Science & Technology",
+      "keywords": [
+        "health informatics",
+        "health information systems",
+        "eHealth"
+      ],
+      "duration": null,
+      "description": "Graduate certificate option within the Master of Digital Innovation covering health information flow, health information systems and knowledge management.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/program-sites/digital-innovation/program-details/health-informatics.html"
+    },
+    {
+      "name": "Biological Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "bioresource engineering",
+        "agricultural engineering"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Biological Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project) and thesis-based PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/graduate-students.html"
+    },
+    {
+      "name": "Chemical Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "process engineering",
+        "chemical processes"
+      ],
+      "duration": "MASc about 2 years; PhD 3-4 years",
+      "description": "Chemical Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project) and thesis-based PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/peas/programs/graduate/grad-chemical-engineering.html"
+    },
+    {
+      "name": "Civil Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "structural engineering",
+        "geotechnical",
+        "transportation"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Civil Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project) and thesis-based PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/civil-resource/programs/graduate-studies/civil-engineering.html"
+    },
+    {
+      "name": "Environmental Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "water treatment",
+        "environment",
+        "sustainability"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Environmental Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project).",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/civil-resource/programs/graduate-studies/environmental-engineering.html"
+    },
+    {
+      "name": "Mineral Resource Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "mining",
+        "mineral processing",
+        "resources"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Mineral Resource Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project).",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/civil-resource/programs.html"
+    },
+    {
+      "name": "Electrical and Computer Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "electrical engineering",
+        "computer engineering",
+        "power systems",
+        "electronics"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Electrical and Computer Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project) and thesis-based PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/graduate-students.html"
+    },
+    {
+      "name": "Industrial Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "operations research",
+        "supply chain",
+        "optimization"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Industrial Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project) and thesis-based PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/industrial/graduate.html"
+    },
+    {
+      "name": "Materials Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "materials science",
+        "metallurgy",
+        "composites"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Materials Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project).",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/materials-engineering-masc.html"
+    },
+    {
+      "name": "Mechanical Engineering",
+      "level": "graduate",
+      "credentials": [
+        "MEng",
+        "MASc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "mechanical design",
+        "thermofluids",
+        "robotics"
+      ],
+      "duration": "MASc about 2 years",
+      "description": "Mechanical Engineering graduate study: MASc (minimum four courses, graduate seminar and research thesis), MEng (professional, course/project-based terminal degree, typically seven courses plus a project) and thesis-based PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Course-based",
+        "Project-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/mechanical-engineering-masc.html"
+    },
+    {
+      "name": "Internetworking",
+      "level": "graduate",
+      "credentials": [
+        "MEng"
+      ],
+      "faculty": "Faculty of Engineering",
+      "field": "Engineering",
+      "keywords": [
+        "networking",
+        "network engineering",
+        "telecommunications",
+        "cybersecurity"
+      ],
+      "duration": null,
+      "description": "Professional course-based MEng in Internetworking (no MASc offered in this area).",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/engineering/graduate-students.html"
+    },
+    {
+      "name": "Biology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "ecology",
+        "evolution",
+        "genetics",
+        "marine biology",
+        "molecular biology"
+      ],
+      "duration": "MSc 2 years; PhD 4 years",
+      "description": "Thesis-based MSc (two years) and PhD (four years) with research in molecular, cellular and developmental biology, ecology and evolution, genetics and genomics, and marine biology; 25+ research groups.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/biology-msc.html"
+    },
+    {
+      "name": "Chemistry",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "analytical chemistry",
+        "organic chemistry",
+        "inorganic",
+        "physical chemistry"
+      ],
+      "duration": null,
+      "description": "Thesis-based programs with research in analytical, biochemistry, inorganic, organic and physical chemistry.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/chemistry-msc.html"
+    },
+    {
+      "name": "Earth Sciences",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "geology",
+        "earth and environmental sciences",
+        "geoscience"
+      ],
+      "duration": null,
+      "description": "Thesis-based MSc and PhD in Earth Sciences offered by the Department of Earth and Environmental Sciences.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/explore/departments-programs.html"
+    },
+    {
+      "name": "Oceanography",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "ocean science",
+        "marine science",
+        "physical oceanography",
+        "biological oceanography"
+      ],
+      "duration": null,
+      "description": "Thesis-based programs in the Department of Oceanography, with a large running-seawater system, high-pressure deep-sea simulation facilities and large fish-study tanks.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/oceanography-msc.html"
+    },
+    {
+      "name": "Mathematics",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "pure mathematics",
+        "applied mathematics",
+        "math"
+      ],
+      "duration": "PhD 5+ years",
+      "description": "Research programs in the Department of Mathematics and Statistics; PhD requires a comprehensive exam within one year, four graduate courses, a research seminar and a thesis.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/mathematics-phd.html"
+    },
+    {
+      "name": "Statistics",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "statistics",
+        "data analysis",
+        "biostatistics"
+      ],
+      "duration": "PhD about 4 years",
+      "description": "Research programs; PhD requires a comprehensive exam within one year, coursework, statistics seminars and a research thesis.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/math-stats/programs/graduate-studies.html"
+    },
+    {
+      "name": "Physics",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "physics",
+        "atmospheric science",
+        "astrophysics",
+        "condensed matter",
+        "biophysics"
+      ],
+      "duration": "PhD 5+ years",
+      "description": "Thesis-based programs in the Department of Physics and Atmospheric Science spanning atmospheric physics, geophysics, quantum optics, condensed matter, subatomic physics, astrophysics and biophysics.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/physics-phd.html"
+    },
+    {
+      "name": "Psychology and Neuroscience",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Science & Mathematics",
+      "keywords": [
+        "psychology",
+        "neuroscience",
+        "cognitive science",
+        "brain"
+      ],
+      "duration": null,
+      "description": "Thesis-based programs with Experimental and Neuroscience streams integrating psychology, cell biology, genetics, physiology and anatomy.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/psychology-neuroscience-msc.html"
+    },
+    {
+      "name": "Clinical Psychology",
+      "level": "graduate",
+      "credentials": [
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Health Sciences",
+      "keywords": [
+        "clinical psychology",
+        "psychologist",
+        "mental health"
+      ],
+      "duration": null,
+      "description": "PhD in Clinical Psychology accredited by the Canadian Psychological Association.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/psychology_neuroscience/programs/graduate-programs.html"
+    },
+    {
+      "name": "Economics",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Business & Economics",
+      "keywords": [
+        "economics",
+        "econometrics",
+        "economic policy"
+      ],
+      "duration": null,
+      "description": "Research (thesis-based) graduate economics programs listed by the Faculty of Science.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/future-students/future-grad-students.html"
+    },
+    {
+      "name": "Development Economics",
+      "level": "graduate",
+      "credentials": [
+        "MDE"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Business & Economics",
+      "keywords": [
+        "development economics",
+        "international development",
+        "economic policy"
+      ],
+      "duration": null,
+      "description": "Course-based professional master's in development economics.",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/future-students/future-grad-students.html"
+    },
+    {
+      "name": "Marine Management",
+      "level": "graduate",
+      "credentials": [
+        "MMM"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "ocean governance",
+        "marine affairs",
+        "fisheries",
+        "coastal management"
+      ],
+      "duration": "16 months",
+      "description": "16-month course-based, interdisciplinary professional master's from the Marine Affairs Program; cohort of about 20 admitted each September.",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/marine-management-mmm.html"
+    },
+    {
+      "name": "Fisheries Science",
+      "level": "graduate",
+      "credentials": [
+        "MFSc"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "fisheries",
+        "aquatic resources",
+        "marine science"
+      ],
+      "duration": null,
+      "description": "Course-based professional master's in fisheries science.",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/future-students/future-grad-students.html"
+    },
+    {
+      "name": "Resource and Environmental Management",
+      "level": "graduate",
+      "credentials": [
+        "MREM"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environmental management",
+        "sustainability",
+        "natural resources",
+        "conservation"
+      ],
+      "duration": "16 months",
+      "description": "Professional management-focused degree blending intensive coursework with a paid first-year internship and a culminating project; offered by the School for Resource and Environmental Studies.",
+      "experiential": [
+        "internship"
+      ],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/academics/programs/graduate/resource-and-environmental-management/program-details/mrem-mi.html"
+    },
+    {
+      "name": "Environmental Studies",
+      "level": "graduate",
+      "credentials": [
+        "MES"
+      ],
+      "faculty": "Faculty of Science",
+      "field": "Agriculture & Environment",
+      "keywords": [
+        "environmental studies",
+        "environment",
+        "sustainability research"
+      ],
+      "duration": null,
+      "description": "Research (thesis-based) master's offered through the School for Resource and Environmental Studies.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/science/future-students/future-grad-students.html"
+    },
+    {
+      "name": "Information and Resource and Environmental Management (combined)",
+      "level": "graduate",
+      "credentials": [
+        "MI",
+        "MREM"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Interdisciplinary",
+      "keywords": [
+        "information management",
+        "environmental management",
+        "combined degree"
+      ],
+      "duration": "28 months",
+      "description": "Canada's first combined MI/MREM: a 63-credit-hour course-based combined master's delivered in person.",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/combined-mi-mrem.html"
+    },
+    {
+      "name": "Information",
+      "level": "graduate",
+      "credentials": [
+        "MI",
+        "GDIM"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Social Sciences",
+      "keywords": [
+        "library science",
+        "MLIS",
+        "librarianship",
+        "archives",
+        "information management"
+      ],
+      "duration": "20+ months",
+      "description": "Master of Information (formerly the MLIS), accredited by the American Library Association; 48 credit hours. The school also offers a Graduate Diploma in Information Management.",
+      "experiential": [],
+      "options": [
+        "Course-based"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/management/school-of-information-management/programs.html"
+    },
+    {
+      "name": "Business Administration",
+      "level": "graduate",
+      "credentials": [
+        "MBA"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Business & Economics",
+      "keywords": [
+        "MBA",
+        "business",
+        "management",
+        "finance",
+        "leadership"
+      ],
+      "duration": "Corporate Residency: 23 months",
+      "description": "MBA pathways: full-time Corporate Residency MBA (paid 8-month residency, AACSB and CEWIL accredited, optional fall exchange), Career Advance MBA for experienced professionals in Canada, and Blended/Online MBAs specializing in Financial Services or Leadership.",
+      "experiential": [
+        "internship",
+        "coop",
+        "exchange"
+      ],
+      "options": [
+        "Online",
+        "Part-time"
+      ],
+      "admission": "Corporate Residency: four-year bachelor's with minimum GPA 3.0/4.3 in last 60 credit hours; Career Advance: 5+ years relevant work experience and Canadian residence",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/business-administration-mba-corporate-residency.html"
+    },
+    {
+      "name": "Business Administration and Law (combined)",
+      "level": "graduate",
+      "credentials": [
+        "JD",
+        "MBA"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Business & Economics",
+      "keywords": [
+        "JD/MBA",
+        "business law",
+        "combined degree"
+      ],
+      "duration": null,
+      "description": "Combined Juris Doctor and Master of Business Administration.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/combined-jd-mba.html"
+    },
+    {
+      "name": "Public Administration",
+      "level": "graduate",
+      "credentials": [
+        "MPA",
+        "MPA(M)",
+        "GDPA"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Social Sciences",
+      "keywords": [
+        "public policy",
+        "government",
+        "public sector",
+        "management"
+      ],
+      "duration": "MPA 2 years",
+      "description": "Master of Public Administration, the MPA (Management) for working public-sector professionals, and a Graduate Diploma in Public Administration.",
+      "experiential": [],
+      "options": [
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/public-administration-management-mpa-m.html"
+    },
+    {
+      "name": "Management",
+      "level": "graduate",
+      "credentials": [
+        "PhD"
+      ],
+      "faculty": "Faculty of Management",
+      "field": "Business & Economics",
+      "keywords": [
+        "management research",
+        "business PhD",
+        "organizational studies"
+      ],
+      "duration": "4-5 years full-time; up to 8 part-time",
+      "description": "Cross-disciplinary PhD: 21-27 credit hours of coursework over two years, then comprehensive exams, thesis proposal and original research.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Part-time"
+      ],
+      "admission": "Thesis-based master's or equivalent; minimum GPA 3.0/4.3",
+      "url": "https://www.dal.ca/study/programs/graduate-professional/management-phd.html"
+    },
+    {
+      "name": "Law",
+      "level": "graduate",
+      "credentials": [
+        "LLM",
+        "PhD"
+      ],
+      "faculty": "Schulich School of Law",
+      "field": "Law",
+      "keywords": [
+        "law",
+        "legal research",
+        "LLM",
+        "graduate law"
+      ],
+      "duration": null,
+      "description": "Graduate research degrees in law (LLM and PhD).",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/gradstudies/programs/graduate-programs.html"
+    },
+    {
+      "name": "Nursing",
+      "level": "graduate",
+      "credentials": [
+        "MN",
+        "MScN",
+        "PhD"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Nursing",
+      "keywords": [
+        "nursing",
+        "nurse practitioner",
+        "mental health and addictions",
+        "advanced nursing"
+      ],
+      "duration": null,
+      "description": "Master of Nursing (including Nurse Practitioner, Mental Health and Addictions, and Professional streams), a Master of Science in Nursing, and a PhD in Nursing.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/programs.html"
+    },
+    {
+      "name": "Social Work",
+      "level": "graduate",
+      "credentials": [
+        "MSW"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Social Sciences",
+      "keywords": [
+        "social work",
+        "MSW",
+        "online social work"
+      ],
+      "duration": null,
+      "description": "Master of Social Work offered on campus or fully online.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/programs.html"
+    },
+    {
+      "name": "Occupational Therapy",
+      "level": "graduate",
+      "credentials": [
+        "MSc (OT)",
+        "MSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "occupational therapy",
+        "occupational science",
+        "rehabilitation"
+      ],
+      "duration": null,
+      "description": "Entry-to-practice MSc in Occupational Therapy and a fully online Master of Science in Occupational Science.",
+      "experiential": [],
+      "options": [
+        "Online"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/programs.html"
+    },
+    {
+      "name": "Kinesiology",
+      "level": "graduate",
+      "credentials": [
+        "MSc"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "kinesiology",
+        "exercise science",
+        "physical activity"
+      ],
+      "duration": null,
+      "description": "MSc in Kinesiology from the School of Health and Human Performance; small classes of 5-10 students.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/health-humanperformance/programs/graduate-studies.html"
+    },
+    {
+      "name": "Health Promotion",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "health promotion",
+        "public health",
+        "community health"
+      ],
+      "duration": null,
+      "description": "MA in Health Promotion from the School of Health and Human Performance.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/health-promotion-ma.html"
+    },
+    {
+      "name": "Leisure Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Social Sciences",
+      "keywords": [
+        "leisure",
+        "recreation",
+        "community recreation"
+      ],
+      "duration": null,
+      "description": "MA in Leisure Studies from the School of Health and Human Performance.",
+      "experiential": [],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/health/health-humanperformance/programs/graduate-studies.html"
+    },
+    {
+      "name": "Health",
+      "level": "graduate",
+      "credentials": [
+        "PhD"
+      ],
+      "faculty": "Faculty of Health",
+      "field": "Health Sciences",
+      "keywords": [
+        "health research",
+        "interdisciplinary health",
+        "PhD in Health"
+      ],
+      "duration": "2 years after thesis master's; 3 after non-thesis master's",
+      "description": "Interdisciplinary full-time, in-person PhD in Health.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/health-phd.html"
+    },
+    {
+      "name": "Pathology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "pathology",
+        "disease",
+        "laboratory medicine"
+      ],
+      "duration": "PhD 4-6 years",
+      "description": "Research-focused, thesis-based MSc and PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/pathology-msc.html"
+    },
+    {
+      "name": "Pharmacology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "pharmacology",
+        "drugs",
+        "therapeutics"
+      ],
+      "duration": "MSc 2 years; PhD about 4 years",
+      "description": "Full-time, in-person thesis MSc and PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/pharmacology-msc.html"
+    },
+    {
+      "name": "Microbiology and Immunology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "microbiology",
+        "immunology",
+        "virology",
+        "bacteriology"
+      ],
+      "duration": null,
+      "description": "MSc and PhD with specializations in bacteriology and microbial pathogens, cancer, immunology/inflammation, and virology.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://medicine.dal.ca/departments/department-sites/microbiology/education/graduate-programs.html"
+    },
+    {
+      "name": "Biochemistry and Molecular Biology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "biochemistry",
+        "molecular biology",
+        "biomedical"
+      ],
+      "duration": null,
+      "description": "Research MSc and PhD in the Faculty of Medicine.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://medicine.dal.ca/programs/grad-postdoc/opportunities.html"
+    },
+    {
+      "name": "Community Health and Epidemiology",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "epidemiology",
+        "public health",
+        "population health",
+        "biostatistics"
+      ],
+      "duration": null,
+      "description": "Research MSc and PhD in the Faculty of Medicine.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://medicine.dal.ca/programs/grad-postdoc/opportunities.html"
+    },
+    {
+      "name": "Medical Neuroscience",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "neuroscience",
+        "anatomy",
+        "neurobiology"
+      ],
+      "duration": null,
+      "description": "Research MSc and PhD in the Faculty of Medicine.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://medicine.dal.ca/programs/grad-postdoc/opportunities.html"
+    },
+    {
+      "name": "Physiology and Biophysics",
+      "level": "graduate",
+      "credentials": [
+        "MSc",
+        "PhD"
+      ],
+      "faculty": "Faculty of Medicine",
+      "field": "Medicine & Dentistry",
+      "keywords": [
+        "physiology",
+        "biophysics",
+        "biomedical"
+      ],
+      "duration": null,
+      "description": "Research MSc and PhD in the Faculty of Medicine.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://medicine.dal.ca/programs/grad-postdoc/opportunities.html"
+    },
+    {
+      "name": "Classics",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "classics",
+        "ancient history",
+        "Greek",
+        "Latin"
+      ],
+      "duration": null,
+      "description": "Graduate study in Classics (MA, PhD).",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/programs.html"
+    },
+    {
+      "name": "English",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "English literature",
+        "literary studies",
+        "writing"
+      ],
+      "duration": null,
+      "description": "Graduate study in English (MA, PhD).",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/english-ma.html"
+    },
+    {
+      "name": "French",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "French literature",
+        "francophone studies",
+        "French language"
+      ],
+      "duration": null,
+      "description": "Graduate study in French (MA, PhD).",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/programs.html"
+    },
+    {
+      "name": "History",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "history",
+        "historical research"
+      ],
+      "duration": "12-16 months (MA)",
+      "description": "Thesis-based MA (typically 12-16 months) and PhD with comprehensive exams 12 months into the program.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/history/programs/graduate-programs.html"
+    },
+    {
+      "name": "Philosophy",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Arts & Humanities",
+      "keywords": [
+        "philosophy",
+        "ethics",
+        "logic"
+      ],
+      "duration": null,
+      "description": "MA (one-year for philosophy honours graduates, two-year option for related honours degrees) and PhD for MA holders.",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/philosophy/programs/graduate-and-phd-programs.html"
+    },
+    {
+      "name": "Political Science",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "politics",
+        "political science",
+        "government",
+        "international relations"
+      ],
+      "duration": "16+ months (MA)",
+      "description": "MA (18 credit hours plus thesis) and PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/political-science-ma.html"
+    },
+    {
+      "name": "Sociology and Social Anthropology",
+      "level": "graduate",
+      "credentials": [
+        "MA",
+        "PhD"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "sociology",
+        "social anthropology",
+        "anthropology"
+      ],
+      "duration": "16+ months (MA)",
+      "description": "Small, selective MA (16+ months, full- or part-time) and PhD.",
+      "experiential": [
+        "research"
+      ],
+      "options": [
+        "Thesis",
+        "Part-time"
+      ],
+      "admission": null,
+      "url": "https://www.dal.ca/study/programs/graduate-professional/sociology-ma.html"
+    },
+    {
+      "name": "International Development Studies",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Social Sciences",
+      "keywords": [
+        "international development",
+        "global development"
+      ],
+      "duration": null,
+      "description": "Graduate study in International Development Studies (MA).",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/programs.html"
+    },
+    {
+      "name": "Musicology",
+      "level": "graduate",
+      "credentials": [
+        "MA"
+      ],
+      "faculty": "Faculty of Arts and Social Sciences",
+      "field": "Music & Performing Arts",
+      "keywords": [
+        "musicology",
+        "music history"
+      ],
+      "duration": null,
+      "description": "Graduate study in Musicology (MA).",
+      "experiential": [
+        "research"
+      ],
+      "options": [],
+      "admission": null,
+      "url": "https://www.dal.ca/faculty/arts/programs.html"
+    }
+  ],
+  "sources": [
+    "https://cdn.dal.ca/content/dam/dalhousie/pdf/academics/academiccalendar/GR_2026_2027.pdf",
+    "https://cdn.dal.ca/content/dam/dalhousie/pdf/faculty/engineering/math-internetworking/Graduate_Studies_Handbook.pdf",
+    "https://medicine.dal.ca/departments/department-sites/microbiology/education/graduate-programs.html",
+    "https://medicine.dal.ca/programs/grad-postdoc/opportunities.html",
+    "https://www.dal.ca/academics/programs/graduate/resource-and-environmental-management/program-details/mrem-mi.html",
+    "https://www.dal.ca/faculty/architecture-planning/school-of-architecture/programs/graduate-programs.html",
+    "https://www.dal.ca/faculty/arts/history/programs/graduate-programs.html",
+    "https://www.dal.ca/faculty/arts/philosophy/programs/graduate-and-phd-programs.html",
+    "https://www.dal.ca/faculty/arts/programs.html",
+    "https://www.dal.ca/faculty/engineering/civil-resource/programs.html",
+    "https://www.dal.ca/faculty/engineering/civil-resource/programs/graduate-studies/civil-engineering.html",
+    "https://www.dal.ca/faculty/engineering/civil-resource/programs/graduate-studies/environmental-engineering.html",
+    "https://www.dal.ca/faculty/engineering/graduate-students.html",
+    "https://www.dal.ca/faculty/engineering/industrial/graduate.html",
+    "https://www.dal.ca/faculty/engineering/mechanical/programs.html",
+    "https://www.dal.ca/faculty/engineering/peas/programs/graduate/grad-chemical-engineering.html",
+    "https://www.dal.ca/faculty/gradstudies/finance-your-studies/tuition-fees.html",
+    "https://www.dal.ca/faculty/gradstudies/programs/graduate-programs.html",
+    "https://www.dal.ca/faculty/health/health-humanperformance/programs/graduate-studies.html",
+    "https://www.dal.ca/faculty/health/programs.html",
+    "https://www.dal.ca/faculty/management/cege/programs/blended-online-mba.html",
+    "https://www.dal.ca/faculty/management/school-of-information-management/programs.html",
+    "https://www.dal.ca/faculty/science/explore/departments-programs.html",
+    "https://www.dal.ca/faculty/science/future-students/future-grad-students.html",
+    "https://www.dal.ca/faculty/science/math-stats/programs/graduate-studies.html",
+    "https://www.dal.ca/faculty/science/psychology_neuroscience/programs/graduate-programs.html",
+    "https://www.dal.ca/faculty/wil/disciplines/it/masters_applied_computer_science.html",
+    "https://www.dal.ca/study/program-sites/digital-innovation/program-details/health-informatics.html",
+    "https://www.dal.ca/study/programs/graduate-professional/agriculture-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/applied-computer-science-macsc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/architecture-march.html",
+    "https://www.dal.ca/study/programs/graduate-professional/biology-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/business-administration-mba-corporate-residency.html",
+    "https://www.dal.ca/study/programs/graduate-professional/chemistry-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/combined-jd-mba.html",
+    "https://www.dal.ca/study/programs/graduate-professional/combined-mi-mrem.html",
+    "https://www.dal.ca/study/programs/graduate-professional/computer-science-mcsc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/digital-innovation-mdi.html",
+    "https://www.dal.ca/study/programs/graduate-professional/english-ma.html",
+    "https://www.dal.ca/study/programs/graduate-professional/health-phd.html",
+    "https://www.dal.ca/study/programs/graduate-professional/health-promotion-ma.html",
+    "https://www.dal.ca/study/programs/graduate-professional/management-phd.html",
+    "https://www.dal.ca/study/programs/graduate-professional/marine-management-mmm.html",
+    "https://www.dal.ca/study/programs/graduate-professional/materials-engineering-masc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/mathematics-phd.html",
+    "https://www.dal.ca/study/programs/graduate-professional/mechanical-engineering-masc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/oceanography-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/pathology-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/pharmacology-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/physics-phd.html",
+    "https://www.dal.ca/study/programs/graduate-professional/planning-mplan.html",
+    "https://www.dal.ca/study/programs/graduate-professional/political-science-ma.html",
+    "https://www.dal.ca/study/programs/graduate-professional/psychology-neuroscience-msc.html",
+    "https://www.dal.ca/study/programs/graduate-professional/public-administration-management-mpa-m.html",
+    "https://www.dal.ca/study/programs/graduate-professional/sociology-ma.html"
+  ]
+}

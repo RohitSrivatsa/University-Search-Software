@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NS Program Finder</title>
+<meta name="claude:search" content="A search tool covering every degree, diploma and graduate program at Nova Scotia's universities. Type a subject to see which schools offer it, at what level, and with which co-op, internship, exchange, service learning and research options. Includes advanced filters, a page per university with admissions and tuition, and a side-by-side program comparison. Styled like a maritime chart with a campus map.">
+<meta name="description" content="Search every program at every Nova Scotia university: credentials, co-op, internships, exchange, service learning, admissions and tuition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="top">
+  <a class="brand" href="#" aria-label="NS Program Finder home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="currentColor"/><path d="M5 5 27 27M27 5 5 27" stroke="var(--sea)" stroke-width="5"/></svg>
+    <span>NS Program Finder</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#" data-r="search">Search</a>
+    <a href="#schools" data-r="schools">Universities</a>
+    <a href="#compare" data-r="compare">Compare <b id="cmpCount" class="count" hidden></b></a>
+    <a href="#about" data-r="about">About the data</a>
+  </nav>
+</header>
+<main id="app" tabindex="-1"><p class="band loading">Loading programs…</p></main>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<footer class="foot band">
+  <p>NS Program Finder gathers public information from each university's official website. Program details, admission requirements and tuition change every year: always confirm on the official page linked with each entry before applying.</p>
+  <p id="footMeta"></p>
+</footer>
+<script src="data/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
